@@ -1,0 +1,43 @@
+# secrets & local runtime
+.config
+.env
+.env.*
+
+# knowledge & indexes (local only)
+data/
+data_backup/
+storage/
+sessions/
+uploads/
+
+# binary / cache leftovers
+*.faiss
+*.npy
+*.pkl
+*.log
+
+# python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# ide / os
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# eval local sets
+eval/questions.jsonl
