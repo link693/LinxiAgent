@@ -3,18 +3,14 @@
 .env
 .env.*
 
-# knowledge & indexes (local only)
+# 知识库原文：含第三方版权资料，默认不入库；请自行放到 data/
 data/
 data_backup/
-storage/
-sessions/
 uploads/
 
-# binary / cache leftovers
-*.faiss
-*.npy
-*.pkl
-*.log
+# 会话与个人 trace（含对话内容）
+sessions/
+storage/traces.jsonl
 
 # python
 .venv/

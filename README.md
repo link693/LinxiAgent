@@ -2,6 +2,8 @@
 
 基于 **RAG + Function Calling** 的智能问答 Agent，支持本地知识库检索增强回答（PDF / Markdown / 文本），知识库未命中时可走联网搜索。
 
+**本仓库已附带八股 / 后端面试向知识库索引**（`storage/`，约 2600+ 切块）：克隆后配置 API Key 即可检索演示，无需先跑 Embedding。原文 PDF 因版权与体积未上传，扩充资料时请自行放入 `data/` 再提取、重建。
+
 ---
 
 ## 架构
@@ -80,18 +82,22 @@ pip install -r requirements.txt
 cp .config.example .config          # Windows: copy .config.example .config
 # 编辑 .config：填入 API Key，并按需改 CHAT_MODEL / EMBEDDING_MODEL 等
 
-mkdir -p data                       # 放入 pdf / md / txt
 cd ..
-
-python -m LinxiAgent.rag.pdf_extract --workers 4 --no-ocr   # 大 PDF 建议先跑；本地不耗 Embedding
-python -m LinxiAgent.rag.rebuild                            # 建索引（消耗 Embedding 额度；成功后落盘）
-python -m LinxiAgent                                        # CLI
-# python -m LinxiAgent.app.web                              # Web → http://127.0.0.1:7860
+python -m LinxiAgent                # CLI（已有 storage/ 索引时可直接聊）
+# python -m LinxiAgent.app.web      # Web → http://127.0.0.1:7860
 ```
 
-**索引只建一次：** `rebuild` / 首次建库成功后，索引在 `storage/`（`index.faiss` 等）。之后再启动会**直接加载本地索引**，不会重新全量 Embedding。只有换 Embedding 模型、改了切块/资料并主动 `rebuild`、或删掉索引文件时，才会再花向量额度。
+仓库已含 `storage/` 索引时，**一般不必**再 `rebuild`。若要换模型或换自己的资料：
 
-密钥只放 `.config`，勿提交仓库（已在 `.gitignore`）。
+```bash
+# 自备 pdf/md/txt 到 LinxiAgent/data/
+python -m LinxiAgent.rag.pdf_extract --workers 4 --no-ocr
+python -m LinxiAgent.rag.rebuild
+```
+
+**索引只建一次：** 成功后落在 `storage/`。之后启动会直接加载，不会全量 Embedding。换 Embedding 模型、改切块/资料并 `rebuild`、或删掉索引后才会再消耗向量额度。
+
+密钥只放 `.config`，勿提交仓库。
 
 ---
 
@@ -108,24 +114,22 @@ LinxiAgent/
 ├── eval/           # 检索评测
 ├── tests/
 ├── docs/           # README 演示截图
-├── data/           # 知识库原文（可选，自备）
-├── storage/        # 索引 / 提取缓存（自动生成）
-├── sessions/       # 会话历史（自动生成）
+├── data/           # 知识库原文（不入库；请自备）
+├── storage/        # 【已入库】八股知识库索引 / 提取缓存
+├── sessions/       # 会话历史（不入库，自动生成）
 ├── .config.example
 └── requirements.txt
 ```
 
 ### `data/` · `storage/` · `sessions/`
 
-均不入库，克隆后没有也正常，**都不必事先手建**。
+| 目录 | 是否进仓库 | 说明 |
+|------|------------|------|
+| `data/` | **否** | 放 pdf/md/txt。第三方八股 PDF 有版权且体积大（单文件常 >50MB），公开仓库不上传；请自行准备 |
+| `storage/` | **是** | 已包含构建好的八股/面试知识库索引（FAISS + chunks 等），clone 即可检索；`traces.jsonl` 仍忽略 |
+| `sessions/` | **否** | 首次对话自动创建；删除只影响聊天记录 |
 
-| 目录 | 作用 | 不建 / 为空 | 何时出现 |
-|------|------|-------------|----------|
-| `data/` | 知识库原文（pdf/md/txt） | 可启动；本地检索无内容 | **你自己**放资料时创建 |
-| `storage/` | 索引、PDF 提取缓存、traces | 可启动；无索引则 RAG 不可用 | `pdf_extract` / `rebuild` 成功时**自动创建** |
-| `sessions/` | 多会话历史 | 无影响 | 首次对话落盘时**自动创建** |
-
-`storage/` 可整夹删除后重建索引（不影响会话）。`sessions/` 删除等于清空聊天记录（不影响索引）。
+`storage/` 可删后按自己的 `data/` 重新 `pdf_extract` + `rebuild`。
 
 ---
 

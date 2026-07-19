@@ -1,0 +1,2535 @@
+⼩林⼋股⾯试题汇总⼤家好，我是⼩林。
+我在公众号「⼩林coding」已经累计发布了 300+ 多篇互联⽹中⼤后端开发的⾯经，涵盖腾讯、字节、阿⾥、 美团、京东、快⼿、百度、滴滴、⽶哈游等互联⽹公司，也涵盖部分中⼩⼚、银⾏、国企的⾯经。
+所有的⾯经都来⾃于同学们真实⾯试题库，并且我针对每⼀篇⾯经都做了解析。
+我想着，既然已经输出这么多⾯试题了，那么⼲脆就整理⼀个⾯试题集合了。
+说⼲就⼲，当时临时有了这个想法，花了 5 个⼩时翻阅了以前⾃⼰发布过的 200 多篇⾯经，然后针对每⼀篇的问题进⾏分类收集。
+不整理还不知道，⼀整理直接吓⼀跳了，竟然共整理出了 40 万字的⾯试题，具体有多少个⾯试题，我已经数不过来了，⼏百个肯定是有的。
+再次感概，这就是坚持的⼒量，当⼀件⼩事情坚持做个⼀年，就有质的变化了。
+当初写图解系列⽂章也是如此，没想着⼀开始要写⼀个很完整的系列，只是每周写⼀篇，按知识点顺序往下写，坚持⼀年之后，就慢慢形成了⼀个体系的图解系列⽂章了。
+
+我们总是⾼估短期的努⼒，低估了长期的努⼒。
+粗糙的开始，才是最重要，完美的准备只会让⾃⼰懈怠，总感觉⾃⼰这没准备好，那没准备好，最终计划就是⼀直搁置的状态。
+虽然这套⾯试题不是像图解系列这样体系的学习内容，但是⾮常适合⼤家⾯试突击的时候快速复习，以⾯试作为驱动⼒，⾼效地复习⼋股⽂。
+当然，也可以作为⼤家⾃⼰学完后端开发的知识之后，检验⾃⼰的学习成果，看⼀下⾯对这些问题的时候，是否能回答出来，如果感觉某个⾯试题不太模糊，就可以针对性的去翻阅书籍和资料加强，如此往复，你不想变强都难。
+这套 Java ⾯试题有什么优势？
+覆盖⾯⼴：共近 20 套⾯试题，覆盖 Java 基础、Java 集合、Java 并发、JVM、Spring、C++、Golang、MySQL、Redis、消息队列、分布式、系统设计、⽹络、操作系统、数据结构与算法、Linux命令、Git命令，都是互联⽹⼤⼚后端开发⾯试常考的知识内容内容质量⾼：全部⾯试题都由⼩林亲⾃整理的，每⼀套⾯试题都是万字内容，平均 1.5w+ 字，最⾼近 3w+字，全套⾯试题近 40 万字⾼命中率：全部⾯试题都来⾃于真实⾯试题，并且都是最近⼀年出现的题⽬，学到的就会被问到，投⼊产出涵盖企业多：涵盖腾讯、字节、阿⾥、 美团、京东、快⼿、百度、滴滴、⽶哈游等互联⽹⼤⼚的⾯试题，也涵盖部分中⼩⼚、银⾏、国企的⾯试题清晰分类：每⼀个⾯试题都针对做好了清晰的分类，便于逐个攻克知识点，还有⼀些⼀层⼀层追问的⾯试也收录进来了复习完这⼀套⼩林的⾯试题集合，等于⾯完了各⼤互联⽹公司，你就说值不值得学！
+有错误怎么办？
+⼩林是个⼿残党，时常写出错别字。
+如果你在学习的过程中，如果你发现有任何错误或者疑惑的地⽅，欢迎你通过以下⽅式给我反馈：
+登记飞书表格：⼩林图解⽹站问题反馈登记（推荐）
+在线⽹站阅读⼋股⾯试题汇总在线阅读地址是：https://www.xiaolincoding.com/interview/
+
+近 20 套⾯试题：Java 基础、Java 集合、Java 并发、Java 虚拟机、Spring、C++、Golang、MySQL、Redis、消息队列、分布式、系统设计、⽹络、操作系统、数据结构与算法、Linux命令、Git命令Java⾯试篇⾯试题名称题⽬数量字数统计Java基础⾯试题95 题
+2.5w 字Java集合⾯试题55 题
+1.6w 字Java并发编程⾯试题72 题
+2.6w 字Java虚拟机⾯试题40 题
+1.6w 字Spring⾯试题65 题
+2.3w 字C++⾯试篇C++⾯试题123 题
+2.8w 字Golang⾯试题
+
+Go⾯试题125 题
+2.2w 字数据库⾯试篇MySQL⾯试题102 题
+3.1w 字Redis⾯试题55 题
+2.4w 字计算机基础⾯试篇操作系统⾯试题57 题
+2.4w 字计算机⽹络⾯试题81 题
+2.8w 字数据结构与算法⾯试题35 题
+1.3w 字消息队列⾯试篇消息队列⾯试题37 题
+1.3w 字分布式⾯试篇分布式⾯试题16 题7k 字系统设计⾯试篇
+
+系统设计⾯试题9 题5k 字⼯具命令⾯试篇Linux 命令⾯试题21 题3k 字Git 命令⾯试题4 题847 字测试开发⾯试篇测试开发⾯试全攻略业务测试⾯试题154 题
+2.3w 字Python⾃动化测试⾯试题63 题7k 字Java⾃动化测试⾯试题63 题8k 字性能测试⾯试题105 题
+1.8w 字扩充⾯试篇后端技术进阶之路（系统设计、消息队列、后端场景、微服务、分布式等等）
+期待看完这套近 50 万字的⾯试题的同学，都是⼤⼚ offer 收割机！
+对了，最新的互联⽹⼤⼚后端⾯经都会在公众号⾸发，别忘记关注哦！！如果你想加⼊百⼈技术交流群，扫码下⽅⼆维码回复「加群」。
+
+图解计算机基础认准小林coding每一张图都包含小林的认真只为帮助大家能更好的理解①关注公众号回复「图解」
+获取图解系列PDF关注公众号回复「加群拉你进百人技术交流群扫一扫，关注「小林coding』公众号C++面试题一站式学习与面试2000+热门题库免费刷！
+题目全栈覆盖，助你拿offer!
+海量题库刷不停趣味闯关技术题库微信扫码立即开始！
+告别死记硬背，闯关练习陪你春招、秋招最热题型全覆盖轻松进步，每一关都在悄悄变强。
+多名大厂老鸟精心把关筛选1000+精品关卡等你来战2k+道命中率超高必刷题简历押题模拟面试专项突破，大厂标准提取核心问题垂直领域靶向强化问题-思路-答案三位一体简历深挖，六大维度全面拷问个性化精准预测真实场景完整演练牛面题库让面试准备更高效一→niumianoffer.com
+
+C++训练营：针对对⾯试求职的 C++ 开发特训，⼤⼚导师全程带练，帮助学员从语法基础到项⽬实战，冲击⾼薪offer⼤家好，我是⼩林。
+说实话，C++ 的⾯试是所有语⾔⾥我觉得最难准备的，因为它考的东西实在太杂了。你以为把语法背熟就够了，结果⾯试官上来就问你虚函数表的内存布局、智能指针的引⽤计数实现，或者直接让你⼿写⼀个 shared_ptr。
+这篇⽂章把 C++ ⾯试中⾼频出现的问题都整理下来了，基本上覆盖了从基础语法到内存管理、从⾯向对象到 STL、再到 C++11 新特性这⼀整条线。内容不算少，但我尽量把每个知识点都讲清楚，不只是给你⼀个结论，⽽是把背后的原理也说明⽩，因为很多⾯试官就是喜欢追着问"为什么"。
+这⾥⾯有⼏块内容特别值得重点关注：
+指针和内存管理：这是 C++ 的核⼼，悬空指针、野指针、malloc/new 的区别、内存对齐，⾯试⼏乎必问。
+虚函数和多态：虚函数表的结构、纯虚函数、为什么析构函数要写成虚函数，这些是⾯向对象部分的重点。
+STL 容器：各种容器的底层实现、迭代器失效的场景，map 和 unordered_map 的区别，别只会⽤，要知道原理。
+智能指针：shared_ptr、unique_ptr、weak_ptr 的使⽤和循环引⽤问题，现在⼏乎是标配考点。
+C++11 新特性：右值引⽤、移动语义、lambda 表达式、auto 推导，这些在⼤⼚⾯试⾥问得越来越多。
+如果你是刚开始准备，建议先把 C++ 基础和⾯向对象的部分搞透，再去看 STL 和新特性。遇到不理解的地⽅多结合代码去看，光靠背是很难真正掌握的。
+C++基础什么是指针？指针的⼤⼩及⽤法？
+指针： 指向另外⼀种类型的复合类型。
+指针的⼤⼩： 在 64 位计算机中，指针占 8 个字节空间。
+
+#include<iostream>
+using namespace std;
+int main(){
+    int *p = nullptr;
+    cout << sizeof(p) << endl; // 8
+char *p1 = nullptr;
+    cout << sizeof(p1) << endl; // 8
+    return 0;
+}
+指针的⽤法：
+指向普通对象的指针:
+#include <iostream>
+class A
+{
+};
+int main()
+{
+    A *p = new A();
+    return 0;
+}
+指向常量对象的指针：常量指针
+#include <iostream>
+using namespace std;
+int main(void)
+{
+    const int c_var = 10;
+    const int * p = &c_var;
+    cout << *p << endl;
+    return 0;
+}
+指向函数的指针：函数指针
+#include <iostream>
+using namespace std;
+int add(int a, int b){
+    return a + b;
+}
+
+int main(void)
+{
+    int (*fun_p)(int, int);
+    fun_p = add;
+    cout << fun_p(1, 6) << endl;
+    return 0;
+}
+指向对象成员的指针，包括指向对象成员函数的指针和指向对象成员变量的指针。
+特别注意：定义指向成员函数的指针时，要标明指针所属的类。
+#include <iostream>
+using namespace std;
+class A
+{
+public:
+    int var1, var2;
+    int add(){
+        return var1 + var2;
+    }
+};
+int main()
+{
+    A ex;
+    ex.var1 = 3;
+    ex.var2 = 4;
+int *p = &ex.var1; // 指向对象成员变ᰁ
+    cout << *p << endl;
+int (A::*fun_p)(); // 成员函数指针
+    fun_p = &A::add;   // 必须加 &
+cout << (ex.*fun_p)() << endl; // 调⽤成员函数
+    return 0;
+}
+this 指针：指向类的当前对象的指针常量。
+#include <iostream>
+#include <cstring>
+using namespace std;
+class A
+{
+public:
+    void set_name(string tmp)
+    {
+        this->name = tmp;
+    }
+
+void set_age(int tmp)
+    {
+        this->age = age;
+    }
+    void set_sex(int tmp)
+    {
+        this->sex = tmp;
+    }
+    void show()
+    {
+        cout << "Name: " << this->name << endl;
+        cout << "Age: " << this->age << endl;
+        cout << "Sex: " << this->sex << endl;
+    }
+private:
+    string name;
+    int age;
+    int sex;
+};
+int main()
+{
+    A *p = new A();
+    p->set_name("Alice");
+    p->set_age(16);
+    p->set_sex(1);
+    p->show();
+return 0;
+什么是野指针和悬空指针？
+悬空指针： 若指针指向⼀块内存空间，当这块内存空间被释放后，该指针依然指向这块内存空间，此时，称该指针
+为“悬空指针”。
+void *p = malloc(size);
+free(p);
+// 此时，p 指向的内存空间已释放， p 就是悬空指针。
+“野指针”是指不确定其指向的指针，未初始化的指针为“野指针”。
+void *p;
+// 此时 p 是“ᰀ指针”。
+
+指针和引⽤的区别是什么？
+指针所指向的内存空间在程序运⾏过程中可以改变，⽽引⽤所绑定的对象⼀旦绑定就不能改变。（是否可指针本⾝在内存中占有内存空间，引⽤相当于变量的别名，在内存中不占内存空间。（是否占内存）
+指针可以为空，但是引⽤必须绑定对象。（是否可为空）
+指针可以有多级，但是引⽤只能⼀级。（是否能为多级）
+常量指针和指针常量的区别是什么？
+常量指针：常量指针本质上是个指针，只不过这个指针指向的对象是常量。也就是说，不可以通过对指针解引⽤修改指针指向的内容，⽽可以修改指针的指向。
+特点：const 的位置在指针声明运算符 *的左侧。只要 const 位于* 的左侧，⽆论它在类型名的左边或右边，都表⽰指向常量的指针。（可以这样理解，* 左侧表⽰指针指向的对象，该对象为常量，那么该指针为常量指针。）
+const int * p;
+int const * p;
+注意 1：指针指向的对象不能通过这个指针来修改，也就是说常量指针可以被赋值为变量的地址，之所以叫做常量指针，是限制了通过这个指针修改变量的值。
+#include <iostream>using namespace std;
+int main()
+{const int c_var = 8;
+    const int *p = &c_var;
+    *p = 6;            // error: assignment of read-only location '* p'
+    return 0;
+}注意 2：虽然常量指针指向的对象不能变化，可是因为常量指针本⾝是⼀个变量，因此，可以被重新赋值。例如：
+
+#include <iostream>
+using namespace std;
+int main()
+{
+    const int c_var1 = 8;
+    const int c_var2 = 8;
+    const int *p = &c_var1;
+    p = &c_var2;
+    return 0;
+}
+指针常量的本质上是个常量，只不过这个常量的值是⼀个指针，和上⾯那个恰恰相反，不可以修改指针的指向，但
+可以通过对指针解引⽤修改指针指向的内容。
+特点：const 位于指针声明操作符右侧，表明该对象本⾝是⼀个常量， 左侧表⽰该指针指向的类型，即以 为分界
+线，其左侧表⽰指针指向的类型，右侧表⽰指针本⾝的性质。
+const int var;
+int * const c_p = &var;
+注意 1：指针常量的值是指针，这个值因为是常量，所以指针本⾝不能改变。
+#include <iostream>
+using namespace std;
+int main()
+{
+    int var, var1;
+    int * const c_p = &var;
+    c_p = &var1; // error: assignment of read-only variable 'c_p'
+    return 0;
+}
+注意 2：指针的内容可以改变。
+#include <iostream>
+using namespace std;
+int main()
+{
+    int var = 3;
+    int * const c_p = &var;
+    *c_p = 12;
+    return 0;
+}
+函数指针和指针函数的区别是什么？
+
+指针函数本质是⼀个函数，只不过该函数的返回值是⼀个指针。相对于普通函数⽽⾔，只是返回值是指针。
+#include <iostream>
+using namespace std;
+struct Type
+{
+  int var1;
+  int var2;
+};
+Type * fun(int tmp1, int tmp2){
+    Type * t = new Type();
+    t->var1 = tmp1;
+    t->var2 = tmp2;
+    return t;
+}
+int main()
+{
+    Type *p = fun(5, 6);
+    return 0;
+}
+函数指针本质是⼀个指针变量，只不过这个指针指向⼀个函数。函数指针即指向函数的指针。举例：
+#include <iostream>
+using namespace std;
+int fun1(int tmp1, int tmp2)
+{
+  return tmp1 * tmp2;
+}
+int fun2(int tmp1, int tmp2)
+{
+  return tmp1 / tmp2;
+}
+int main()
+{
+  int (*fun)(int x, int y);
+  fun = fun1;
+  cout << fun(15, 5) << endl;
+  fun = fun2;
+  cout << fun(15, 5) << endl;
+  return 0;
+}
+/*
+运⾏结果：
+75
+3
+两者区别：
+函数指针是个指针，专门指向函数的指针变量，⽐如能存某个函数的地址，通过它能调⽤对应的函数。
+
+指针函数则是个函数，只是这个函数的返回值是指针类型，调⽤后会得到⼀个指针结果。
+关键看名字最后俩字，“函数指针” 核⼼是指针，⽤来指向函数；“指针函数” 核⼼是函数，特点是返回指针。别被名字顺序迷惑，重点在结尾，⼀个是指针，⼀个是函数，这就是两者最根本的不同。
+指针和引⽤值传递的区别是什么？
+值传递是指将参数的值复制⼀份，传递给函数或⽅法进⾏操作。在值传递中，函数或⽅法对参数进⾏修改不会影响到原始的变量值。
+指针引⽤是指将参数的内存地址传递给函数或⽅法，使得函数或⽅法可以直接访问和修改原始变量的值。在指针引⽤中，函数或⽅法对参数的修改会直接反映在原始变量上。
+函数传参⽤引⽤的作⽤是什么？
+可以避免避免拷贝，使⽤引⽤传参可以避免对⼤型对象进⾏复制。如果传递⼀个对象作为值参数，会触发对象的拷贝构造函数，造成额外的开销。⽽使⽤引⽤传参，可以直接在函数中操作原始对象，避免了拷贝操作。
+参数传递时，值传递、引⽤传递、指针传递的区别？
+参数传递的三种⽅式：
+值传递：形参是实参的拷贝，函数对形参的所有操作不会影响实参。
+指针传递：本质上是值传递，只不过拷贝的是指针的值，拷贝之后，实参和形参是不同的指针，通过指针可以间接的访问指针所指向的对象，从⽽可以修改它所指对象的值。
+引⽤传递：当形参是引⽤类型时，我们说它对应的实参被引⽤传递。
+#include <iostream>using namespace std;
+void fun1(int tmp){ // 值传递cout << &tmp << endl;
+
+void fun2(int * tmp){ // 指针传递
+    cout << tmp << endl;
+}
+void fun3(int &tmp){ // 引⽤传递
+    cout << &tmp << endl;
+}
+int main()
+{
+    int var = 5;
+    cout << "var 在主函数中的地址：" << &var << endl;
+cout << "var 值传递时的地址：";
+    fun1(var);
+cout << "var 指针传递时的地址：";
+    fun2(&var);
+cout << "var 引⽤传递时的地址：";
+    fun3(var);
+    return 0;
+}
+运⾏结果：
+var 在主函数中的地址：0x23fe4c
+var 值传递时的地址：0x23fe20
+var 指针传递时的地址：0x23fe4c
+var 引⽤传递时的地址：0x23fe4c
+说明：从上述代码的运⾏结果可以看出，只有在值传递时，形参和实参的地址不⼀样，在函数体内操作的不是变量
+本⾝。引⽤传递和指针传递，在函数体内操作的是变量本⾝。
+C++全局变量、局部变量、静态全局变量、静态局部变量的区别？
+C++ 变量根据定义的位置的不同的⽣命周期，具有不同的作⽤域，作⽤域可分为 6 种：全局作⽤域，局部作⽤域，
+语句作⽤域，类作⽤域，命名空间作⽤域和⽂件作⽤域。
+从作⽤域看：
+
+全局变量：具有全局作⽤域。全局变量只需在⼀个源⽂件中定义，就可以作⽤于所有的源⽂件。当然，其他不包含全局变量定义的源⽂件需要⽤extern 关键字再次声明这个全局变量。
+静态全局变量：具有⽂件作⽤域。它与全局变量的区别在于如果程序包含多个⽂件的话，它作⽤于定义它的⽂件⾥，不能作⽤到其它⽂件⾥，即被static 关键字修饰过的变量具有⽂件作⽤域。这样即使两个不同的源⽂件都定义了相同名字的静态全局变量，它们也是不同的变量。
+局部变量：具有局部作⽤域。它是⾃动对象（auto），在程序运⾏期间不是⼀直存在，⽽是只在函数执⾏期间存在，函数的⼀次调⽤执⾏结束后，变量被撤销，其所占⽤的内存也被收回。
+静态局部变量：具有局部作⽤域。它只被初始化⼀次，⾃从第⼀次被初始化直到程序运⾏结束都⼀直存在，它和全局变量的区别在于全局变量对所有的函数都是可见的，⽽静态局部变量只对定义⾃⼰的函数体始终可从分配内存空间看：
+静态存储区：全局变量，静态局部变量，静态全局变量。
+栈：局部变量。
+全局变量定义在头⽂件中有什么问题？
+如果在头⽂件中定义全局变量，当该头⽂件被多个⽂件 include 时，该头⽂件中的全局变量就会被定义多次，导致重复定义，因此不能再头⽂件中定义全局变量。
+extern C 的作⽤是什么？
+当 C++ 程序 需要调⽤ C 语⾔编写的函数，C++ 使⽤链接指⽰，即 extern “C” 指出任意⾮ C++ 函数所⽤的语⾔。
+举例：
+// 可能出现在 C++ 头⽂件<cstring>中的链接指示extern "C"{int strcmp(const char*, const char*);
+}sizeof(1==1) 在 C 和 C++ 中分别是什么结果？
+C 语⾔代码：
+
+#include<stdio.h>
+void main(){
+    printf("%d\n", sizeof(1==1));
+}
+运⾏结果：
+C++ 代码：
+#include <iostream>
+using namespace std;
+int main() {
+    cout << sizeof(1==1) << endl;
+    return 0;
+}
+C 和 C++ struct 的区别？
+在 C 语⾔中 struct 是⽤户⾃定义数据类型；在 C++ 中 struct 是抽象数据类型，⽀持成员函数的定义。
+C 语⾔中 struct 没有访问权限的设置，是⼀些变量的集合体，不能定义成员函数；C++ 中 struct 可以和类⼀
+样，有访问权限，并可以定义成员函数。
+C 语⾔中 struct 定义的⾃定义数据类型，在定义该类型的变量时，需要加上 struct 关键字，例如：struct A
+var;，定义 A 类型的变量；⽽ C++ 中，不⽤加该关键字，例如：A var;
+C++ 中 struct和Class区别是什么？
+在 C++ 中，struct 和 class 是两种⽤于定义⾃定义数据类型的关键字，它们的核⼼功能相似（都能包含成员变量
+和成员函数），但存在⼀些关键区别，主要体现在默认访问权限和默认继承⽅式上：
+默认访问权限不同：struct 默认访问权限为 public，class 默认访问权限为 private。⽐如：
+
+struct A {
+    int x;  // 默认 public，外部可直接访问
+    void f() {}  // 默认 public，外部可调⽤
+};
+class B {
+    int y;  // 默认 private，外部⽆法直接访问
+    void g() {}  // 默认 private，外部⽆法直接调⽤
+};
+int main() {
+    A a;
+    a.x = 10;  // 合法（struct 成员默认 public）
+    a.f();     // 合法
+B b;
+    b.y = 20;  // 编译错误（class 成员默认 private）
+    b.g();     // 编译错误
+    return 0;
+}
+默认继承⽅式不同：当使⽤继承时，两者的默认继承权限也不同，struct 默认继承⽅式为 public 继承，
+class 默认继承⽅式为 private 继承。⽐如：
+struct Base {
+    int x;
+};
+// struct 默认 public 继承：Base 的 public 成员在 Derived1 中仍为 public
+struct Derived1 : Base {
+    // 可直接访问 Base::x，外部也可通过 Derived1 对象访问 x
+// class 默认 private 继承：Base 的 public 成员在 Derived2 中变为 private
+class Derived2 : Base {
+    // 可直接访问 Base::x，但外部⽆法通过 Derived2 对象访问 x
+int main() {
+    Derived1 d1;
+    d1.x = 10;  // 合法（public 继承）
+Derived2 d2;
+    d2.x = 20;  // 编译错误（private 继承）
+    return 0;
+}
+
+为什么有了 class 还保留 struct？
+C++ 是在 C 语⾔的基础上发展起来的，为了与 C 语⾔兼容，C++ 中保留了 struct。
+struct 和 union 的区别是什么？
+说明：union 是联合体，struct 是结构体。
+区别：
+联合体和结构体都是由若⼲个数据类型不同的数据成员组成。使⽤时，联合体只有⼀个有效的成员；⽽结构
+体所有的成员都有效。
+对联合体的不同成员赋值，将会对覆盖其他成员的值，⽽对于结构体的对不同成员赋值时，相互不影响。
+联合体的⼤⼩为其内部所有变量的最⼤值，按照最⼤类型的倍数进⾏分配⼤⼩；结构体分配内存的⼤⼩遵循
+内存对齐原则。
+#include <iostream>
+using namespace std;
+typedef union
+{
+    char c[10];
+    char cc1; // char 1 字节，按该类型的倍数分配⼤⼩
+} u11;
+typedef union
+{
+    char c[10];
+    int i; // int 4 字节，按该类型的倍数分配⼤⼩
+} u22;
+typedef union
+{
+    char c[10];
+    double d; // double 8 字节，按该类型的倍数分配⼤⼩
+} u33;
+typedef struct s1
+{
+    char c;   // 1 字节
+    double d; // 1（char）+ 7（内存对⻬）+ 8（double）= 16 字节
+} s11;
+typedef struct s2
+    char c;   // 1 字节
+
+char cc;  // 1（char）+ 1（char）= 2 字节
+    double d; // 2 + 6（内存对⻬）+ 8（double）= 16 字节
+} s22;
+typedef struct s3
+{
+    char c;   // 1 字节
+    double d; // 1（char）+ 7（内存对⻬）+ 8（double）= 16 字节
+    char cc;  // 16 + 1（char）+ 7（内存对⻬）= 24 字节
+} s33;
+int main()
+{
+    cout << sizeof(u11) << endl; // 10
+    cout << sizeof(u22) << endl; // 12
+    cout << sizeof(u33) << endl; // 16
+    cout << sizeof(s11) << endl; // 16
+    cout << sizeof(s22) << endl; // 16
+    cout << sizeof(s33) << endl; // 24
+cout << sizeof(int) << endl;    // 4
+    cout << sizeof(double) << endl; // 8
+    return 0;
+}
+class 和 struct 的异同是什么？
+struct 和 class 都可以⾃定义数据类型，也⽀持继承操作。
+struct 中默认的访问级别是 public，默认的继承级别也是 public；class 中默认的访问级别是 private，默认
+的继承级别也是 private。
+当 class 继承 struct 或者 struct 继承 class 时，默认的继承级别取决于 class 或 struct 本⾝，class（private 继
+承），struct（public 继承），即取决于派⽣类的默认继承级别。
+struct A{}；
+class B : A{}; // private 继承
+struct C : B{}； // public 继承
+举例:
+#include<iostream>
+class A{
+public:
+    void funA(){
+        cout << "class A" << endl;
+
+}
+};
+struct B: A{ // 由于 B 是 struct，A 的默认继承级别为 public
+public:
+    void funB(){
+        cout << "class B" << endl;
+    }
+};
+class C: B{ // 由于 C 是 class，B 的默认继承级别为 private，所以⽆法访问基类 B 中的 printB 函数
+int main(){
+    A ex1;
+    ex1.funA(); // class A
+B ex2;
+    ex2.funA(); // class A
+    ex2.funB(); // class B
+C ex3;
+    ex3.funB(); // error: 'B' is not an accessible base of 'C'.
+    return 0;
+}
+class 可以⽤于定义模板参数，struct 不能⽤于定义模板参数。
+C 和 C++ static 的区别是什么？
+在 C 语⾔中，使⽤ static 可以定义局部静态变量、外部静态变量、静态函数
+在 C++ 中，使⽤ static 可以定义局部静态变量、外部静态变量、静态函数、静态成员变量和静态成员函数。因为
+C++中有类的概念，静态成员变量、静态成员函数都是与类有关的概念。
+C++ static作⽤是什么？
+static 定义静态变量，静态函数。
+
+保持变量内容持久：static 作⽤于局部变量，改变了局部变量的⽣存周期，使得该变量存在于定义后直到程序运⾏
+结束的这段时间。
+#include <iostream>
+using namespace std;
+int fun(){
+    static int var = 1; // var 只在第⼀次进⼊这个函数的时初始化
+    var += 1;
+    return var;
+}
+
+int main()
+{
+    for(int i = 0; i < 10; ++i)
+      cout << fun() << " "; // 2 3 4 5 6 7 8 9 10 11
+    return 0;
+}
+隐藏：static作⽤于全局变量和函数，改变了全局变量和函数的作⽤域，使得全局变量和函数只能在定义它的⽂件中
+使⽤，在源⽂件中不具有全局可见性。（注：普通全局变量和函数具有全局可见性，即其他的源⽂件也可以使
+⽤。）
+static 作⽤于类的成员变量和类的成员函数，使得类变量或者类成员函数和类有关，也就是说可以不定义类的对象
+就可以通过类访问这些静态成员。注意：类的静态成员函数中只能访问静态成员变量或者静态成员函数，不能将静
+态成员函数定义成虚函数。
+#include<iostream>
+using namespace std;
+class A
+{
+private:
+    int var;
+    static int s_var; // 静态成员变ᰁ
+public:
+    void show()
+    {
+        cout << s_var++ << endl;
+    }
+    static void s_show()
+    {
+        cout << s_var << endl;
+    // cout << var << endl; // error: invalid use of member 'A::a' in static member
+function. 静态成员函数不能调⽤⾮静态成员变ᰁ。⽆法使⽤ this.var
+        // show();  // error: cannot call member function 'void A::show()' without
+object. 静态成员函数不能调⽤⾮静态成员函数。⽆法使⽤ this.show()
+    }
+};
+int A::s_var = 1;  // 静态成员变ᰁ在类外进⾏初始化赋值，默认初始化为 0
+int main()
+{
+
+// cout << A::sa << endl;    // error: 'int A::sa' is private within this context
+    A ex;
+    ex.show();
+    A::s_show();
+}
+static 在类中使⽤的注意事项有哪些？
+static 静态成员变量：
+静态成员变量是在类内进⾏声明，在类外进⾏定义和初始化，在类外进⾏定义和初始化的时候不要出现static
+关键字和private、public、protected 访问规则。
+静态成员变量相当于类域中的全局变量，被类的所有对象所共享，包括派⽣类的对象。
+静态成员变量可以作为成员函数的参数，⽽普通成员变量不可以。
+#include <iostream>
+using namespace std;
+class A
+{
+public:
+    static int s_var;
+    int var;
+    void fun1(int i = s_var); // 正确，静态成员变ᰁ可以作为成员函数的参数
+    void fun2(int i = var);   //  error: invalid use of non-static data member 'A::var'
+};
+int main()
+{
+    return 0;
+}
+静态数据成员的类型可以是所属类的类型，⽽普通数据成员的类型只能是该类类型的指针或引⽤。
+#include <iostream>
+using namespace std;
+class A
+public:
+    static A s_var; // 正确，静态数据成员
+    A var;          // error: field 'var' has incomplete type 'A'
+    A *p;           // 正确，指针
+    A &var1;        // 正确，引⽤
+int main()
+{
+
+static 静态成员函数：
+静态成员函数不能调⽤⾮静态成员变量或者⾮静态成员函数，因为静态成员函数没有 this 指针。静态成员函数做为类作⽤域的全局函数。
+静态成员函数不能声明成虚函数（virtual）、const 函数和 volatile 函数。
+static 全局变量和普通全局变量的异同是什么？
+相同点：
+存储⽅式：普通全局变量和 static 全局变量都是静态存储⽅式。
+不同点：
+作⽤域：普通全局变量的作⽤域是整个源程序，当⼀个源程序由多个源⽂件组成时，普通全局变量在各个源⽂件中都是有效的；静态全局变量则限制了其作⽤域，即只在定义该变量的源⽂件内有效，在同⼀源程序的其它源⽂件中不能使⽤它。由于静态全局变量的作⽤域限于⼀个源⽂件内，只能为该源⽂件内的函数公⽤，因此可以避免在其他源⽂件中引起错误。
+初始化：静态全局变量只初始化⼀次，防⽌在其他⽂件中使⽤。
+C++ 静态变量的使⽤场景是什么？未初始化的全局静态变量呢？
+静态变量（包括全局静态、局部静态、类静态成员）的核⼼特点是⽣命周期贯穿程序运⾏始终，且作⽤域受限定，常见使⽤场景如下：
+全局静态变量（static 修饰的全局变量）
+作⽤：限制变量仅在当前⽂件内可见（避免不同⽂件中同名变量冲突），但⽣命周期是整个程序运⾏期间。
+场景：当多个⽂件需要独⽴使⽤同名变量（如统计各模块的内部计数），但不希望被其他⽂件访问或修改时。例：static int count = 0;（仅当前 .cpp ⽂件可访问，其他⽂件即使声明 extern int count 也⽆法使⽤）。
+局部静态变量（函数内的 static 变量）
+作⽤：变量在函数第⼀次调⽤时初始化，后续调⽤不再重新初始化，值会被保留（⽣命周期全局，作⽤域仅限函数内）。
+场景：记录函数被调⽤的次数（如 static int call_count = 0; call_count++;）；单例模式中，确保全局只存在⼀个实例（如函数内返回静态对象的指针）；避免频繁创建销毁临时对象（如⼯具函数中复⽤的
+
+缓冲区）。
+类静态成员变量（static 修饰的类成员）
+作⽤：属于整个类⽽⾮某个对象，所有对象共享该变量，⽣命周期全局，需在类外单独初始化。
+场景：统计类的实例数量（如 static int total;，在构造函数中 total++，析构函数中 total--）；存储类级别的常量或共享配置（如 static const int MAX_SIZE = 100;）。
+未初始化的全局静态变量未初始化的全局静态变量（如 static int a;）有两个关键特性：
+1. ⾃动初始化：编译器会将其默认初始化为 0（包括数值类型为 0，指针类型为 nullptr 等）。
+这是因为全局静态变量存放在内存的 BSS 段（未初始化数据段），程序启动时系统会⾃动将该段所有数据清零。
+2. 作⽤域限制：和初始化的全局静态变量⼀样，仅在当前⽂件内可见，不影响其他⽂件的同名变量。
+// file1.cppstatic int uninit;  // 未初始化，默认值为0，仅file1可⻅// file2.cppstatic int uninit;  // 与file1的uninit⽆关，各⾃为0未初始化的全局静态变量本质上是 “带⽂件作⽤域的零初始化全局变量”，适合需要跨函数（但仅限当前⽂件）共享、且初始值为 0 的场景。
+介绍const 作⽤及⽤法？
+作⽤：
+const 修饰成员变量，定义成 const 常量，相较于宏常量，可进⾏类型检查，节省内存空间，提⾼了效率。
+const 修饰函数参数，使得传递过来的函数参数的值不能改变。
+const 修饰成员函数，使得成员函数不能修改任何类型的成员变量（mutable 修饰的变量除外），也不能调⽤⾮ const 成员函数，因为⾮ const 成员函数可能会修改成员变量。
+在类中的⽤法：
+const 成员变量：
+const 成员变量只能在类内声明、定义，在构造函数初始化列表中初始化。
+const 成员变量只在某个对象的⽣存周期内是常量，对于整个类⽽⾔却是可变的，因为类可以创建多个对象，不同类的 const 成员变量的值是不同的。因此不能在类的声明中初始化 const 成员变量，类的对象还没有创建，编译器不知道他的值。
+
+const 成员函数：
+不能修改成员变量的值，除⾮有 mutable 修饰；只能访问成员变量。
+不能调⽤⾮常量成员函数，以防修改成员变量的值。
+define 和 const 的区别是什么？
+区别：
+编译阶段：define 是在编译预处理阶段进⾏替换，const 是在编译阶段确定其值。
+安全性：define 定义的宏常量没有数据类型，只是进⾏简单的替换，不会进⾏类型安全的检查；const 定义的常量是有类型的，是要进⾏判断的，可以避免⼀些低级的错误。
+内存占⽤：define 定义的宏常量，在程序中使⽤多少次就会进⾏多少次替换，内存中有多个备份，占⽤的是代码段的空间；const 定义的常量占⽤静态存储区的空间，程序运⾏过程中只有⼀份。
+调试：define 定义的宏常量不能调试，因为在预编译阶段就已经进⾏替换了；cons定义的常量可以进⾏调const 的优点：
+有数据类型，在定义式可进⾏安全性检查。
+可调式。
+占⽤较少的空间。
+define 和 typedef 的区别是什么？
+原理：#define 作为预处理指令，在编译预处理时进⾏替换操作，不作正确性检查，只有在编译已被展开的源程序时才会发现可能的错误并报错。typedef 是关键字，在编译时处理，有类型检查功能，⽤来给⼀个已经存在的类型⼀个别名，但不能在⼀个函数定义⾥⾯使⽤ typedef 。
+功能：typedef ⽤来定义类型的别名，⽅便使⽤。#define 不仅可以为类型取别名，还可以定义常量、变量、编译开关等。
+作⽤域：#define 没有作⽤域的限制，只要是之前预定义过的宏，在以后的程序中都可以使⽤，⽽ typedef有⾃⼰的作⽤域。
+指针的操作：typedef 和 #define 在处理指针时不完全⼀样
+#include <iostream>
+#define INTPTR1 int *typedef int * INTPTR2;
+
+int main()
+{
+    INTPTR1 p1, p2; // p1: int *; p2: int
+    INTPTR2 p3, p4; // p3: int *; p4: int *
+int var = 1;
+    const INTPTR1 p5 = &var; // 相当于 const int * p5; 常ᰁ指针，即不可以通过 p5 去修改 p5 指
+向的内容，但是 p5 可以指向其他内容。
+    const INTPTR2 p6 = &var; // 相当于 int * const p6; 指针常ᰁ，不可使 p6 再指向其他内容。
+
+    return 0;
+}volatile 的作⽤？是否具有原⼦性，对编译器有什么影响？
+volatile 的作⽤：当对象的值可能在程序的控制或检测之外被改变时，应该将该对象声明为 violatile，告知编译器不应对这样的对象进⾏优化。
+volatile不具有原⼦性。
+volatile 对编译器的影响：使⽤该关键字后，编译器不会对相应的对象进⾏优化，即不会将变量从内存缓存到寄存器中，防⽌多个线程有可能使⽤内存中的变量，有可能使⽤寄存器中的变量，从⽽导致程序错误。
+什么情况下⼀定要⽤ volatile， 能否和 const ⼀起使⽤？
+使⽤ volatile 关键字的场景：
+当多个线程都会⽤到某⼀变量，并且该变量的值有可能发⽣改变时，需要⽤ volatile 关键字对该变量进⾏修中断服务程序中访问的变量或并⾏设备的硬件寄存器的变量，最好⽤ volatile 关键字修饰。
+volatile 关键字和 const 关键字可以同时使⽤，某种类型可以既是 volatile 又是 const ，同时具有⼆者的属性。
+为什么⼀般将析构函数设置为虚函数？
+
+析构函数被设为虚函数主要是为了解决基类指针指向派⽣类对象时的资源释放问题。
+如果我们有⼀个基类指针，它实际上指向⼀个派⽣类对象，当我们删除这个基类指针时，如果析构函数不是虚函数，那么就只会调⽤基类的析构函数，⽽不会调⽤派⽣类的析构函数。这可能会导致派⽣类对象的⼀些资源没有被正确释放，从⽽引发内存泄漏等问题。
+如果我们将析构函数设置为虚函数，那么在删除基类指针时，会⾸先调⽤派⽣类的析构函数，然后再调⽤基类的析构函数，从⽽确保所有的资源都能被正确释放。
+析构函数为什么通常是会做成⼀个虚函数呢？
+如果⼀个类有虚函数，就应该为其定义⼀个虚析构函数。这是因为在使⽤delete操作符释放⼀个指向派⽣类对象的基类指针时，如果基类的析构函数不是虚函数，那么只会调⽤基类的析构函数，⽽不会调⽤派⽣类的析构函数，这样就会导致内存泄漏和未定义⾏为的问题。通过将析构函数定义为虚函数，可以确保在释放派⽣类对象时，先调⽤派⽣类的析构函数，再调⽤基类的析构函数，从⽽避免内存泄漏和未定义⾏为的问题。
+为什么析构函数⼀般写为虚函数？
+如果析构函数不被声明成虚函数，则编译器实施静态绑定，在删除基类指针时，只会调⽤基类的析构函数⽽不调⽤派⽣类析构函数，这样就会造成派⽣类对象析构不完全，造成内存泄漏。
+所以在实现多态时，当⽤基类操作派⽣类，在析构时防⽌只析构基类⽽不析构派⽣类的状况发⽣，要将基类的析构函数声明为虚函数。
+为什么构造函数不写为虚函数？
+从存储空间⾓度：虚函数对应⼀个vtable，可是这个vtable其实是存储在对象的内存空间的。问题出来了，如果构造函数是虚的，就需要通过 vtable来调⽤，可是对象还没有实例化，也就是内存空间还没有，⽆法找到vtable，所以构造函数不能是虚函数。
+从使⽤⾓度：虚函数的作⽤在于通过⽗类的指针或者引⽤来调⽤它的时候能够变成调⽤⼦类的那个成员函数。⽽构造函数是在创建对象时⾃动调⽤的，不可能通过⽗类的指针或者引⽤去调⽤，因此也就规定构造函数不能是虚函
+
+什么是内联函数？
+在C++中，使⽤关键字"inline"可以声明⼀个内联函数。声明为内联函数的函数会在编译时被视为候选项，编译器会
+尝试将其展开，将函数体直接插⼊到调⽤点处。这样可以避免函数调⽤的开销，减少了函数调⽤的栈帧等额外开
+销，从⽽提⾼程序的执⾏效率。
+宏定义（define）和内联函数（inline）的区别是什么？
+内联函数是在编译时展开，⽽宏在编译预处理时展开；在编译的时候，内联函数直接被嵌⼊到⽬标代码中
+去，⽽宏只是⼀个简单的⽂本替换。
+内联函数是真正的函数，和普通函数调⽤的⽅法⼀样，在调⽤点处直接展开，避免了函数的参数压栈操作，
+减少了调⽤的开销。⽽宏定义编写较为复杂，常需要增加⼀些括号来避免歧义。
+宏定义只进⾏⽂本替换，不会对参数的类型、语句能否正常编译等进⾏检查。⽽内联函数是真正的函数，会
+对参数的类型、函数体内的语句编写是否正确等进⾏检查。
+#define MAX(a, b) ((a) > (b) ? (a) : (b))
+inline int fun_max(int a, int b)
+{
+    return a > b ? a : b;
+}
+int main()
+{
+    int var = 1;
+    cout << MAX(var, 5) << endl;
+    cout << fun_max(var, 0) << endl;
+    return 0;
+}
+/*
+程序运⾏结果：
+5
+1
+
+内联函数有什么缺点？
+内联函数的缺点主要有以下⼏点：
+代码膨胀：内联函数会在每个调⽤它的地⽅进⾏代码替换，这可能导致代码膨胀。如果内联函数体⾮常⼤或者被频繁调⽤，会增加可执⾏⽂件的⼤⼩，可能导致缓存不命中，影响性能。
+编译时间增加：内联函数需要在每个调⽤点进⾏代码替换，这会增加编译时间。特别是当内联函数被⼴泛使⽤时，编译时间可能会显著增加。
+可读性降低：内联函数会将函数体嵌⼊到调⽤点，可能导致代码的可读性降低。函数体被分散在多个地⽅，可能会使代码难以理解和维护。
+include “ “ 和 <> 的区别是什么？
+include<⽂件名> 和 #include”⽂件名” 的区别:
+查找⽂件的位置：include<⽂件名>在标准库头⽂件所在的⽬录中查找，如果没有，再到当前源⽂件所在⽬录下查找；#include”⽂件名” 在当前源⽂件所在⽬录中进⾏查找，如果没有；再到系统⽬录中查找。
+使⽤习惯：对于标准库中的头⽂件常⽤ include<⽂件名>，对于⾃⼰定义的头⽂件，常⽤ #include”⽂件名”void*是什么?
+void*是⼀种通⽤的指针类型，被称为"⽆类型指针"。它可以⽤来表⽰指向任何类型的指针，因为void*指针没有指定特定的数据类型。
+由于void*是⽆类型的，它不能直接进⾏解引⽤操作，也不能进⾏指针运算。在使⽤void*指针时，需要将其转换为具体的指针类型才能进⾏操作。
+void*指针常⽤于需要在不同类型之间进⾏通⽤操作的情况，例如在函数中传递任意类型的指针参数或在动态内存分配中使⽤。
+malloc的参数列表 void*怎么转化为int*的？
+可以使⽤类型转换将void*指针转化为int*指针。以下是将void*指针转化为int*指针的⽰例代码：
+
+void* voidPtr = malloc(sizeof(int));  // 分配内存并返回void*指针
+int* intPtr = (int*)voidPtr;           // 将void*指针转化为int*指针
+// 现在可以通过intPtr指针访问int类型的数据
+*intPtr = 42;
+在上述⽰例中，使⽤malloc函数分配了存储⼀个int类型数据所需的内存，并返回了⼀个void*指针。然后，通过
+将void*指针转换为int*指针，将其赋值给intPtr变量。现在，可以通过intPtr指针访问和操作int类型的数据。
+sizeof 和 strlen 的区别是什么？
+strlen 是头⽂件 中的函数，sizeof 是 C++ 中的运算符。
+strlen 测量的是字符串的实际长度（其源代码如下），以 \0 结束。⽽ sizeof 测量的是字符数组的分配⼤⼩。
+strlen 源代码:
+size_t strlen(const char *str) {
+    size_t length = 0;
+    while (*str++)
+        ++length;
+    return length;
+}
+#include <iostream>
+#include <cstring>
+int main()
+{
+    char arr[10] = "hello";
+    cout << strlen(arr) << endl; // 5
+    cout << sizeof(arr) << endl; // 10
+    return 0;
+}
+若字符数组 arr 作为函数的形参，sizeof(arr) 中 arr 被当作字符指针来处理，strlen(arr) 中 arr 依然是字符数组，从
+下述程序的运⾏结果中就可以看出。
+#include <iostream>
+#include <cstring>
+void size_of(char arr[])
+{
+
+cout << sizeof(arr) << endl; // warning: 'sizeof' on array function parameter 'arr'
+will return size of 'char*' .
+    cout << strlen(arr) << endl;
+}
+int main()
+{
+    char arr[20] = "hello";
+    size_of(arr);
+    return 0;
+}
+/*
+输出结果：
+8
+5
+*/
+strlen 本⾝是库函数，因此在程序运⾏过程中，计算长度；⽽ sizeof 在编译时，计算长度；
+sizeof 的参数可以是类型，也可以是变量；strlen 的参数必须是 char* 类型的变量。
+explicit 的作⽤是什么？
+作⽤：⽤来声明类构造函数是显⽰调⽤的，⽽⾮隐式调⽤，可以阻⽌调⽤构造函数时进⾏隐式转换。只可⽤于修饰
+单参构造函数，因为⽆参构造函数和多参构造函数本⾝就是显⽰调⽤的，再加上 explicit 关键字也没有什么意义。
+隐式转换：
+#include <iostream>
+using namespace std;
+class A {
+public:
+    int var;
+    A(int tmp) {
+        var = tmp;
+    }
+};
+int main() {
+    A ex = 10; // 发⽣了隐式转换
+    return 0;
+}
+上述代码中，A ex = 10; 在编译时，进⾏了隐式转换，将 10 转换成 A 类型的对象，然后将该对象赋值给 ex，等同
+于如下操作：
+
+为了避免隐式转换，可⽤ explicit 关键字进⾏声明：
+#include <iostream>
+using namespace std;
+class A {
+public:
+    int var;
+    explicit A(int tmp) {
+        var = tmp;
+        cout << var << endl;
+    }
+};
+int main() {
+    A ex(100);
+    A ex1 = 10; // error: conversion from 'int' to non-scalar type 'A' requested
+    return 0;
+}
+memcpy 函数的底层原理是什么？
+memcpy 函数的底层原理简单说就是直接操作内存块的⼆进制数据。它会从源地址开始，逐个字节（或按更⾼效的
+块）复制数据到⽬标地址，直到复制完指定的字节数。
+底层实现通常会做优化，⽐如对对齐的内存块⽤更⼤的单位（如 4 字节、8 字节）批量复制，⽐单字节循环更快；
+对未对齐的部分先⽤单字节处理到对齐位置，再⽤块复制。整个过程不关⼼数据类型，纯粹按字节搬运，所以复制
+后⽬标内存和源内存的⼆进制内容完全⼀致，但不会处理像字符串结束符这类特殊情况。
+void *memcpy(void *dst, const void *src, size_t size)
+{
+    char *psrc;
+    char *pdst;
+if (NULL == dst || NULL == src)
+    {
+        return NULL;
+    }
+if ((src < dst) && (char *)src + size > (char *)dst) // 出现地址᯿叠的情况，⾃后向前拷⻉
+    {
+        psrc = (char *)src + size - 1;
+        pdst = (char *)dst + size - 1;
+        while (size--)
+        {
+
+*pdst-- = *psrc--;
+        }
+    }
+    else
+    {
+        psrc = (char *)src;
+        pdst = (char *)dst;
+        while (size--)
+        {
+            *pdst++ = *psrc++;
+        }
+    }
+return dst;
+strcpy 函数有什么缺陷？
+strcpy 函数的缺陷：strcpy 函数不检查⽬的缓冲区的⼤⼩边界，⽽是将源字符串逐⼀的全部赋值给⽬的字符串地址
+起始的⼀块连续的内存空间，同时加上字符串终⽌符，会导致其他变量被覆盖。
+#include <iostream>
+#include <cstring>
+using namespace std;
+int main()
+{
+    int var = 0x11112222;
+    char arr[10];
+    cout << "Address : var " << &var << endl;
+    cout << "Address : arr " << &arr << endl;
+    strcpy(arr, "hello world!");
+    cout << "var:" << hex << var << endl; // 将变ᰁ var 以 16 进制输出
+    cout << "arr:" << arr << endl;
+    return 0;
+}
+Address : var 0x23fe4c
+Address : arr 0x23fe42
+var:11002164
+arr:hello world!
+说明：从上述代码中可以看出，变量 var 的后六位被字符串 “hello world!” 的 “d!\0” 这三个字符改变，这三
+个字符对应的 ascii 码的⼗六进制为：\0(0x00)，!(0x21)，d(0x64)。
+原因：变量 arr 只分配的 10 个内存空间，通过上述程序中的地址可以看出 arr 和 var 在内存中是连续存放
+
+的，但是在调⽤ strcpy 函数进⾏拷贝时，源字符串 “hello world!” 所占的内存空间为 13，因此在拷贝的过程中会占⽤ var 的内存空间，导致 var的后六位被覆盖。
+C++编译C++的编译过程介绍⼀下？
+C++的编译过程经过了预处理、编译、汇编和链接四个主要阶段：
+预处理：预处理阶段会对源代码进⾏处理，主要包括展开宏定义、处理条件编译指令（如#include、
+#define、#ifdef等）以及删除注释等。预处理的结果是⽣成⼀个经过宏展开和条件处理后的纯C++源代码⽂编译（Compilation）：编译阶段将预处理后的源代码翻译为汇编语⾔，⽣成汇编代码。编译器会进⾏词法分析、语法分析和语义分析，检查代码的正确性，并⽣成中间代码表⽰。
+汇编：汇编阶段将汇编代码转换为机器可以执⾏的⽬标⽂件。汇编器会将汇编代码转化为机器指令，并⽣成与机器硬件平台相关的⽬标⽂件（通常以".obj"或".o"为扩展名）。
+链接：链接阶段将⽬标⽂件与其他必要的库⽂件链接在⼀起，⽣成可执⾏程序。链接器会解析⽬标⽂件中的符号引⽤，将其与其他⽬标⽂件或库⽂件中的符号定义进⾏匹配，最终⽣成⼀个完整的可执⾏⽂件。在链接阶段，还会进⾏地址重定位、符号解析、符号表⽣成等操作，确保程序的正确执⾏。
+静态链接库和动态链接库有什么区别？
+链接⽅式：静态链接库在编译链接时会被完整地复制到可执⾏⽂件中，成为可执⾏⽂件的⼀部分；⽽动态链接库在编译链接时只会在可执⾏⽂件中包含对库的引⽤，实际的库⽂件在运⾏时由操作系统动态加载。
+⽂件⼤⼩：静态链接库会使得可执⾏⽂件的⼤⼩增加，因为库的代码被完整地复制到可执⾏⽂件中；⽽动态链接库不会增加可执⾏⽂件的⼤⼩，因为库的代码在运⾏时才会被加载。
+内存占⽤：静态链接库在运⾏时会被完整地加载到内存中，占⽤固定的内存空间；⽽动态链接库在运⾏时才会被加载，可以在多个进程之间共享，减少内存占⽤。
+可扩展性：动态链接库的可扩展性更好，可以在不修改可执⾏⽂件的情况下替换或添加新的库⽂件，⽽静态链接库需要重新编译链接。
+
+C++⾯向对象什么是⾯向对象？⾯向对象的三⼤特性⾯向对象：对象是指具体的某⼀个事物，这些事物的抽象就是类，类中包含数据（成员变量）和动作（成员⽅法）。
+⾯向对象的三⼤特性：
+封装：将具体的实现过程和数据封装成⼀个函数，只能通过接⼜进⾏访问，降低耦合性。
+继承：⼦类继承⽗类的特征和⾏为，⼦类有⽗类的⾮ private ⽅法或成员变量，⼦类可以对⽗类的⽅法进⾏重写，增强了类之间的耦合性，但是当⽗类中的成员变量、成员函数或者类本⾝被 final 关键字修饰时，修饰的类不能继承，修饰的成员不能重写或修改。
+多态：多态就是不同继承类的对象，对同⼀消息做出不同的响应，基类的指针指向或绑定到派⽣类的对象，使得基类指针呈现不同的表现⽅式。
+C++特性介绍⼀下？
+封装是将⼀些数据和函数封装到类中，这样外层调⽤类只会调⽤到设计者想让他调⽤的⽅法；
+继承的话，我常是设计⼀个基类，然后分别设置⼦类去继承基类的⼀些⽅法，尤其是虚函数，针对不同⼦类的特点对虚函数进⾏重写。
+继承还有公有和私有两种⽅法，公有继承是将基类的成员都原封不动的继承下来，私有继承则会将其改为私有部分；多态的话，是有函数重载和之前提到的虚函数，函数重载是可以使得相同的函数⾯对不同的参数个数或者类型进⾏不同的⽅式实现。
+如何理解 C++ 是⾯向对象编程？
+说明：该问题最好结合⾃⼰的项⽬经历进⾏展开解释，或举⼀些恰当的例⼦，同时对⽐下⾯向过程编程。
+⾯向过程编程：⼀种以执⾏程序操作的过程或函数为中⼼编写软件的⽅法。程序的数据通常存储在变量中，与这些过程是分开的。所以必须将变量传递给需要使⽤它们的函数。缺点：随着程序变得越来越复杂，程序数据与运⾏代码的分离可能会导致问题。例如，程序的规范经常会发⽣变化，从⽽需要更改数据的格式或数
+
+据结构的设计。当数据结构发⽣变化时，对数据进⾏操作的代码也必须更改为接受新的格式。查找需要更改
+的所有代码会为程序员带来额外的⼯作，并增加了使代码出现错误的机会。
+⾯向对象编程（Object-Oriented Programming, OOP）：以创建和使⽤对象为中⼼。⼀个对象（Object）就
+是⼀个软件实体，它将数据和程序在⼀个单元中组合起来。对象的数据项，也称为其属性，存储在成员变量
+中。对象执⾏的过程被称为其成员函数。将对象的数据和过程绑定在⼀起则被称为封装。
+⾯向对象编程进⼀步说明：
+⾯向对象编程将数据成员和成员函数封装到⼀个类中，并声明数据成员和成员函数的访问级别（public、
+private、protected），以便控制类对象对数据成员和函数的访问，对数据成员起到⼀定的保护作⽤。⽽且在
+类的对象调⽤成员函数时，只需知道成员函数的名、参数列表以及返回值类型即可，⽆需了解其函数的实现
+原理。当类内部的数据成员或者成员函数发⽣改变时，不影响类外部的代码。
+重载、重写、隐藏的区别是什么？
+重载：是指同⼀可访问区内被声明⼏个具有不同参数列（参数的类型、个数、顺序）的同名函数，根据参数列表确
+定调⽤哪个函数，重载不关⼼函数返回类型。
+class A {
+public:
+    void fun(int tmp);
+    void fun(float tmp);        // ᯿载 参数类型不同（相对于上⼀个函数）
+    void fun(int tmp, float tmp1); // ᯿载 参数个数不同（相对于上⼀个函数）
+    void fun(float tmp, int tmp1); // ᯿载 参数顺序不同（相对于上⼀个函数）
+    int fun(int tmp);            // error: 'int A::fun(int)' cannot be overloaded 错误：
+注意᯿载不关⼼函数返回类型
+};
+隐藏：是指派⽣类的函数屏蔽了与其同名的基类函数，主要只要同名函数，不管参数列表是否相同，基类函数都会
+被隐藏。
+#include <iostream>
+using namespace std;
+class Base {
+public:
+    void fun(int tmp, float tmp1) {
+        cout << "Base::fun(int tmp, float tmp1)" << endl;
+    }
+};
+class Derive : public Base {
+public:
+    void fun(int tmp) {
+        cout << "Derive::fun(int tmp)" << endl;
+    } // 隐藏基类中的同名函数
+};
+
+int main() {
+    Derive ex;
+    ex.fun(1);       // Derive::fun(int tmp)
+    ex.fun(1, 0.01); // error: candidate expects 1 argument, 2 provided
+    return 0;
+}
+说明：上述代码中 ex.fun(1, 0.01); 出现错误，说明派⽣类中将基类的同名函数隐藏了。若是想调⽤基类中的同名函
+数，可以加上类型名指明 ex.Base::fun(1, 0.01);，这样就可以调⽤基类中的同名函数。
+重写(覆盖)：是指派⽣类中存在重新定义的函数。函数名、参数列表、返回值类型都必须同基类中被重写的函数⼀
+致，只有函数体不同。派⽣类调⽤时会调⽤派⽣类的重写函数，不会调⽤被重写函数。重写的基类中被重写的函数
+必须有 virtual 修饰。
+#include <iostream>
+using namespace std;
+class Base {
+public:
+    virtual void fun(int tmp) {
+        cout << "Base::fun(int tmp) : " << tmp << endl;
+    }
+};
+class Derived : public Base {
+public:
+    virtual void fun(int tmp) {
+        cout << "Derived::fun(int tmp) : " << tmp << endl;
+    } // ᯿写基类中的 fun 函数
+};
+int main() {
+    Base *p = new Derived();
+    p->fun(3); // Derived::fun(int) : 3
+    return 0;
+}
+重写和重载的区别：
+范围区别：对于类中函数的重载或者重写⽽⾔，重载发⽣在同⼀个类的内部，重写发⽣在不同的类之间（⼦
+类和⽗类之间）。
+参数区别：重载的函数需要与原函数有相同的函数名、不同的参数列表，不关注函数的返回值类型；重写的
+函数的函数名、参数列表和返回值类型都需要和原函数相同，⽗类中被重写的函数需要有 virtual 修饰。
+virtual 关键字：重写的函数基类中必须有 virtual关键字的修饰，重载的函数可以有 virtual 关键字的修饰也
+可以没有。
+隐藏和重写，重载的区别：
+范围区别：隐藏与重载范围不同，隐藏发⽣在不同类中。
+参数区别：隐藏函数和被隐藏函数参数列表可以相同，也可以不同，但函数名⼀定相同；当参数不同时，⽆
+论基类中的函数是否被 virtual 修饰，基类函数都是被隐藏，⽽不是重写。
+
+C++的多态是什么？怎么通过虚函数实现？
+C++中的多态性是指的是同⼀个操作作⽤于不同的对象时，可以产⽣不同的⾏为。多态性主要通过虚函数实现，能
+够让你以⽗类的指针或引⽤调⽤⼦类的实现，从⽽在运⾏时决定使⽤哪个函数。
+C++中的多态通常分为两种主要类型：
+编译时多态（静态多态）：通过函数重载和运算符重载实现，在编译时确定调⽤哪个函数。
+运⾏时多态（动态多态）：通过虚函数实现，在运⾏时根据对象的实际类型决定调⽤的函数。实现原理是，
+每个包含虚函数的类都有⼀个虚函数表，这个表记录了该类对象可以调⽤的虚函数指针，每个对象也有⼀个
+隐式的虚函数指针，指向其类的虚函数表。在运⾏时，调⽤虚函数时，程序通过虚函数指针查找正确的函
+虚函数是通过在基类中声明⼀个函数为virtual来实现的。这标志着这个函数可以被派⽣类重写（override）。当
+通过基类指针或引⽤调⽤虚函数时，C++会查找实际对象的类型，调⽤对应的⼦类实现，⽽不是基类的实现。
+下⾯是⼀个简单的⽰例，展⽰了如何使⽤虚函数实现多态。
+1. 定义基类和派⽣类
+#include <iostream>
+using namespace std;
+// 基类
+class Shape {
+public:
+    // 虚函数
+    virtual void draw() {
+        cout << "Drawing Shape" << endl;
+    }
+};
+// 派⽣类：Circle
+class Circle : public Shape {
+public:
+    void draw() override {  // ᯿写虚函数
+        cout << "Drawing Circle" << endl;
+    }
+};
+// 派⽣类：Square
+class Square : public Shape {
+public:
+    void draw() override {  // ᯿写虚函数
+        cout << "Drawing Square" << endl;
+    }
+};
+
+2. 使⽤虚函数
+创建⼀个函数，接受基类指针作为参数，利⽤多态性调⽤不同的派⽣类⽅法。
+void renderShape(Shape* shape) {
+    shape->draw();  // 调⽤虚函数
+}
+int main() {
+    Shape* shape1 = new Circle();  // 创建 Circle 对象
+    Shape* shape2 = new Square();  // 创建 Square 对象
+renderShape(shape1);  // 输出: Drawing Circle
+    renderShape(shape2);  // 输出: Drawing Square
+delete shape1;  // 释放内存
+    delete shape2;  // 释放内存
+C++中的多态怎么实现的？
+C++中的多态主要通过虚函数和继承来实现。多态分为两种：编译时多态和运⾏时多态。
+编译时多态：也称为静态多态或早绑定。这种多态是通过函数重载和模板来实现的。
+运⾏时多态：也称为动态多态或晚绑定。这种多态是通过虚函数和继承来实现的。当基类的指针或引⽤指向
+派⽣类对象时，调⽤的虚函数将是派⽣类的版本，这就实现了运⾏时多态。
+C++多态特性是什么？
+多态是⾯向对象编程（OOP）的重要特性之⼀，它允许不同的对象对同⼀消息（函数调⽤）做出不同的响应。在
+C++ 中，多态主要通过虚函数来实现。
+多态有静态多态和动态多态两种：
+
+静态多态（编译时多态）：主要通过函数重载来实现。函数重载是指在同⼀个作⽤域内，可以有多个同名函数，但是它们的参数列表（参数个数、参数类型或者参数顺序）不同。例如：
+int add(int a, int b) {return a + b;
+}double add(double a, double b) {return a + b;
+}当调⽤add函数时，编译器会根据传⼊的参数类型和个数在编译时期就确定调⽤哪个版本的add函数。
+动态多态（运⾏时多态）：基于虚函数和继承来实现。它允许在运⾏时根据对象的实际类型来调⽤相应的函数。当⼀个类包含虚函数时，编译器会为这个类创建⼀个虚函数表。虚函数表是⼀个函数指针数组，其中存储了这个类的虚函数的地址。每个包含虚函数的类的对象中都会包含⼀个虚函数指针，这个指针指向该类的虚函数表。当通过基类指针或引⽤调⽤虚函数时，程序会根据虚函数指针找到对应的虚函数表，然后在虚函数表中查找要调⽤的虚函数的实际地址，从⽽实现根据对象的实际类型来调⽤函数。
+C++的函数对象是什么？跟普通函数的区别？
+函数对象是指⼀个重载了 operator() 的类或结构体实例。函数对象可以像普通函数⼀样被调⽤，但它们实际上是对象，具有状态和⾏为。
+普通函数与函数对象的区别：
+定时⽅式：普通函数是⽤ 返回类型 函数名(参数) 语法定义的，⽽函数对象是⼀个类或结构体，并重载了operator()。
+状态：普通函数⽆状态，⽽函数对象可以有内置的状态（成员变量）。
+调⽤⽅式：普通函数被直接调⽤，函数对象需要先创建实例，然后⽤实例调⽤。
+灵活性：函数对象可以重载多个操作符或添加更多功能，普通函数则只能定义⼀个函数。
+普通函数：
+int add(int a, int b) {return a + b;
+}函数对象：
+
+class Add {public:
+    int operator()(int a, int b) {return a + b;
+    }};
+Add add;
+int result = add(2, 3); // 调⽤函数对象C++ 类相关class中缺省的函数是什么？
+在C++中，如果⼀个类没有显式地定义「构造函数、析构函数、拷贝构造函数、赋值运算符重载函数」，那么编译器会⾃动⽣成这些函数，这些函数被称为缺省函数。
+什么是纯虚函数？有哪些应⽤场景纯虚函数是在基类中声明的虚函数，它在基类中没有定义，但要求任何派⽣类都要定义⾃⼰的实现⽅法。在C++中，纯虚函数的声明形式如下：
+virtual void function() = 0;
+其中，= 0就表⽰这是⼀个纯虚函数。
+含有纯虚函数的类被称为抽象类。抽象类不能被实例化，只能作为接⼜使⽤。派⽣类必须实现所有的纯虚函数，否则该派⽣类也会变成抽象类。
+纯虚函数的应⽤场景主要包括：
+设计模式：例如在模板⽅法模式中，基类定义⼀个算法的⾻架，⽽将⼀些步骤延迟到⼦类中。这些需要在⼦类中实现的步骤就可以声明为纯虚函数。
+接⼜定义：可以创建⼀个只包含纯虚函数的抽象类作为接⼜。所有实现该接⼜的类都必须提供这些函数的实
+
+什么是虚函数？什么是纯虚函数？
+虚函数：被 virtual 关键字修饰的成员函数，就是虚函数。
+#include <iostream>
+using namespace std;
+class A
+{
+public:
+    virtual void v_fun() // 虚函数
+    {
+        cout << "A::v_fun()" << endl;
+    }
+};
+class B : public A
+{
+public:
+    void v_fun()
+    {
+        cout << "B::v_fun()" << endl;
+    }
+};
+int main()
+{
+    A *p = new B();
+    p->v_fun(); // B::v_fun()
+    return 0;
+}
+纯虚函数：
+纯虚函数在类中声明时，加上 =0；
+含有纯虚函数的类称为抽象类（只要含有纯虚函数这个类就是抽象类），类中只有接⼜，没有具体的实现⽅
+继承纯虚函数的派⽣类，如果没有完全实现基类纯虚函数，依然是抽象类，不能实例化对象。
+说明：
+抽象类对象不能作为函数的参数，不能创建对象，不能作为函数返回类型；
+可以声明抽象类指针，可以声明抽象类的引⽤；
+⼦类必须继承⽗类的纯虚函数，并全部实现后，才能创建⼦类的对象。
+虚函数和纯虚函数的区别？
+
+虚函数和纯虚函数可以出现在同⼀个类中，该类称为抽象基类。（含有纯虚函数的类称为抽象基类）
+使⽤⽅式不同：虚函数可以直接使⽤，纯虚函数必须在派⽣类中实现后才能使⽤；
+定义形式不同：虚函数在定义时在普通函数的基础上加上 virtual 关键字，纯虚函数定义时除了加上virtual
+关键字还需要加上 =0;
+虚函数必须实现，否则编译器会报错；
+对于实现纯虚函数的派⽣类，该纯虚函数在派⽣类中被称为虚函数，虚函数和纯虚函数都可以在派⽣类中重
+析构函数最好定义为虚函数，特别是对于含有继承关系的类；析构函数可以定义为纯虚函数，此时，其所在
+的类为抽象基类，不能创建实例化对象。
+虚函数的实现机制是什么？
+实现机制：虚函数通过虚函数表来实现。虚函数的地址保存在虚函数表中，在类的对象所在的内存空间中，保存了
+指向虚函数表的指针（称为“虚表指针”），通过虚表指针可以找到类对应的虚函数表。虚函数表解决了基类和派⽣
+类的继承问题和类中成员函数的覆盖问题，当⽤基类的指针来操作⼀个派⽣类的时候，这张虚函数表就指明了实际
+应该调⽤的函数
+虚函数表相关知识点：
+虚函数表存放的内容：类的虚函数的地址。
+虚函数表建⽴的时间：编译阶段，即程序的编译过程中会将虚函数的地址放在虚函数表中。
+虚表指针保存的位置：虚表指针存放在对象的内存空间中最前⾯的位置，这是为了保证正确取到虚函数的偏
+移量。
+注：虚函数表和类绑定，虚表指针和对象绑定。即类的不同的对象的虚函数表是⼀样的，但是每个对象都有⾃⼰的
+虚表指针，来指向类的虚函数表。
+例⼦，⽆虚函数覆盖的情况：
+#include <iostream>
+using namespace std;
+class Base
+{
+public:
+    virtual void B_fun1() { cout << "Base::B_fun1()" << endl; }
+    virtual void B_fun2() { cout << "Base::B_fun2()" << endl; }
+    virtual void B_fun3() { cout << "Base::B_fun3()" << endl; }
+};
+class Derive : public Base
+public:
+
+virtual void D_fun1() { cout << "Derive::D_fun1()" << endl; }
+    virtual void D_fun2() { cout << "Derive::D_fun2()" << endl; }
+    virtual void D_fun3() { cout << "Derive::D_fun3()" << endl; }
+};
+int main()
+{
+    Base *p = new Derive();
+    p->B_fun1(); // Base::B_fun1()
+    return 0;
+}
+基类和派⽣类的继承关系：
+基类的虚函数表：
+
+派⽣类的虚函数表：
+主函数中基类的指针 p 指向了派⽣类的对象，当调⽤函数 B_fun1() 时，通过派⽣类的虚函数表找到该函数的地址，从⽽完成调⽤。
+单继承和多继承的虚函数表结构是怎样的？
+编译器处理虚函数表：
+编译器将虚函数表的指针放在类的实例对象的内存空间中，该对象调⽤该类的虚函数时，通过指针找到虚函数表，根据虚函数表中存放的虚函数的地址找到对应的虚函数。
+如果派⽣类没有重新定义基类的虚函数 A，则派⽣类的虚函数表中保存的是基类的虚函数 A 的地址，也就是说基类和派⽣类的虚函数 A 的地址是⼀样的。
+如果派⽣类重写了基类的某个虚函数 B，则派⽣的虚函数表中保存的是重写后的虚函数 B 的地址，也就是说虚函数 B 有两个版本，分别存放在基类和派⽣类的虚函数表中。
+
+如果派⽣类重新定义了新的虚函数 C，派⽣类的虚函数表保存新的虚函数 C 的地址。
+单继承⽆虚函数覆盖的情况：
+#include <iostream>
+using namespace std;
+class Base
+{
+public:
+    virtual void B_fun1() { cout << "Base::B_fun1()" << endl; }
+    virtual void B_fun2() { cout << "Base::B_fun2()" << endl; }
+    virtual void B_fun3() { cout << "Base::B_fun3()" << endl; }
+};
+class Derive : public Base
+{
+public:
+    virtual void D_fun1() { cout << "Derive::D_fun1()" << endl; }
+    virtual void D_fun2() { cout << "Derive::D_fun2()" << endl; }
+    virtual void D_fun3() { cout << "Derive::D_fun3()" << endl; }
+};
+int main()
+{
+    Base *p = new Derive();
+    p->B_fun1(); // Base::B_fun1()
+    return 0;
+}
+基类和派⽣类的继承关系：
+
+基类
+B_fun1()
+B_fun2()
+B_fun3()
+派生类
+D_fun1()
+D_fun2()
+D_fun3()
+基类的虚函数表：
+基类的对象
+虚函数表
+>Base::B_funl()Base::B_fun2()Base::B_fun3()
+派生类的虚函数表：
+
+单继承有虚函数覆盖的情况：
+#include <iostream>
+using namespace std;
+class Base
+{
+public:
+    virtual void fun1() { cout << "Base::fun1()" << endl; }
+    virtual void B_fun2() { cout << "Base::B_fun2()" << endl; }
+    virtual void B_fun3() { cout << "Base::B_fun3()" << endl; }
+};
+class Derive : public Base
+{
+public:
+    virtual void fun1() { cout << "Derive::fun1()" << endl; }
+    virtual void D_fun2() { cout << "Derive::D_fun2()" << endl; }
+    virtual void D_fun3() { cout << "Derive::D_fun3()" << endl; }
+};
+int main()
+{
+    Base *p = new Derive();
+    p->fun1(); // Derive::fun1()
+    return 0;
+}
+派⽣类的虚函数表：
+
+多继承⽆虚函数覆盖的情况：
+#include <iostream>
+using namespace std;
+class Base1
+{
+public:
+    virtual void B1_fun1() { cout << "Base1::B1_fun1()" << endl; }
+    virtual void B1_fun2() { cout << "Base1::B1_fun2()" << endl; }
+    virtual void B1_fun3() { cout << "Base1::B1_fun3()" << endl; }
+};
+class Base2
+{
+public:
+    virtual void B2_fun1() { cout << "Base2::B2_fun1()" << endl; }
+    virtual void B2_fun2() { cout << "Base2::B2_fun2()" << endl; }
+    virtual void B2_fun3() { cout << "Base2::B2_fun3()" << endl; }
+};
+class Base3
+{
+public:
+    virtual void B3_fun1() { cout << "Base3::B3_fun1()" << endl; }
+    virtual void B3_fun2() { cout << "Base3::B3_fun2()" << endl; }
+    virtual void B3_fun3() { cout << "Base3::B3_fun3()" << endl; }
+};
+class Derive : public Base1, public Base2, public Base3
+{
+public:
+    virtual void D_fun1() { cout << "Derive::D_fun1()" << endl; }
+    virtual void D_fun2() { cout << "Derive::D_fun2()" << endl; }
+    virtual void D_fun3() { cout << "Derive::D_fun3()" << endl; }
+};
+int main(){
+    Base1 *p = new Derive();
+    p->B1_fun1(); // Base1::B1_fun1()
+    return 0;
+}
+基类和派⽣类的关系：
+
+派⽣类的虚函数表：（基类的顺序和声明的顺序⼀致）
+多继承有虚函数覆盖的情况：
+#include <iostream>
+using namespace std;
+class Base1
+{
+public:
+    virtual void fun1() { cout << "Base1::fun1()" << endl; }
+    virtual void B1_fun2() { cout << "Base1::B1_fun2()" << endl; }
+
+virtual void B1_fun3() { cout << "Base1::B1_fun3()" << endl; }
+};
+class Base2
+{
+public:
+    virtual void fun1() { cout << "Base2::fun1()" << endl; }
+    virtual void B2_fun2() { cout << "Base2::B2_fun2()" << endl; }
+    virtual void B2_fun3() { cout << "Base2::B2_fun3()" << endl; }
+};
+class Base3
+{
+public:
+    virtual void fun1() { cout << "Base3::fun1()" << endl; }
+    virtual void B3_fun2() { cout << "Base3::B3_fun2()" << endl; }
+    virtual void B3_fun3() { cout << "Base3::B3_fun3()" << endl; }
+};
+class Derive : public Base1, public Base2, public Base3
+{
+public:
+    virtual void fun1() { cout << "Derive::fun1()" << endl; }
+    virtual void D_fun2() { cout << "Derive::D_fun2()" << endl; }
+    virtual void D_fun3() { cout << "Derive::D_fun3()" << endl; }
+};
+int main(){
+    Base1 *p1 = new Derive();
+    Base2 *p2 = new Derive();
+    Base3 *p3 = new Derive();
+    p1->fun1(); // Derive::fun1()
+    p2->fun1(); // Derive::fun1()
+    p3->fun1(); // Derive::fun1()
+    return 0;
+}
+基类和派⽣类的关系：
+
+基类：Base1
+基类：Base2
+基类：Base3
+fun1()
+fun1()
+funi()
+B1_fun2()
+B2_fun2()
+B3_fun2()
+B1_fun3()
+B2_fun3()
+B3_fun3()
+派生类
+fun1()
+D_fun2()
+D_fun3()
+派生类的虚函数表：
+派生类的对象
+虚函数表：Base1
+Derive::funl()
+Basel::B1_fun2()Basel::B1_fun3()Derive::D_fun2()Derive::D_fun3()
+虚函数表：Base2
+Derive::funi()
+Base2::B2_fun2()Base2::B2_fun3()
+虚函数表：Base3
+Derive::funil()
+Base3::B3_fun2()Base3::B3_fun3()
+
+C++空类的⼤⼩是多少？
+C++ 空类的⼤⼩是 1 字节。
+原因很简单：C++ 规定，任何对象都必须有⼀个唯⼀的内存地址。如果空类⼤⼩为 0，那么当创建这个类的多个对
+象时，它们会共享同⼀个地址，这违反了 “每个对象地址唯⼀” 的规则。所以编译器会给空类隐式分配 1 字节的空
+间，⽬的就是为了让这个类的每个实例都能拥有独⼀⽆⼆的内存地址。
+例如：
+class A {};
+int main(){
+  cout<<sizeof(A)<<endl;// 输出 1;
+  A a;
+  cout<<sizeof(a)<<endl;// 输出 1;
+  return 0;
+}
+1. C++空类的⼤⼩不为0，不同编译器设置不⼀样，vs和lg++都是设置为1；
+2. C++标准指出，不允许⼀个对象（当然包括类对象）的⼤⼩为0，不同的对象不能具有相同的地址；
+3. 带有虚函数的C++类⼤⼩不为1，因为每⼀个对象会有⼀个vptr指向虚函数表，具体⼤⼩根据指针⼤⼩确定；
+4. C++中要求对于类的每个实例都必须有独⼀⽆⼆的地址,那么编译器⾃动为空类分配⼀个字节⼤⼩，这样便保
+证了每个实例均有独⼀⽆⼆的内存地址。
+在C++中空类会占⼀个字节，这是为了让对象的实例能够相互区别。具体来说，空类同样可以被实例化，并且每个
+实例在内存中都有独⼀⽆⼆的地址，因此，编译器会给空类隐含加上⼀个字节，这样空类实例化之后就会拥有独⼀
+⽆⼆的内存地址。当该空⽩类作为基类时，该类的⼤⼩就优化为0了，⼦类的⼤⼩就是⼦类本⾝的⼤⼩。这就是所
+谓的空⽩基类最优化。
+空类的实例⼤⼩就是类的⼤⼩，所以sizeof(a)=1字节，如果a是指针，则sizeof(a)就是指针的⼤⼩，即4字节。
+只含虚函数的类的⼤⼩是多⼤？
+因为有虚函数的类对象中都有⼀个虚函数表指针 __vptr，其⼤⼩是4字节（32位机器上）
+class A { virtual Fun(){} };
+int main(){
+  cout<<sizeof(A)<<endl;// 输出 4(32位机器)/8(64位机器);
+  A a;
+  cout<<sizeof(a)<<endl;// 输出 4(32位机器)/8(64位机器);
+  return 0;
+}
+
+⼀个只包含int 变量的空class和只包含int变量的空struct的内存各占多
+只含有⼀个int成员变量的类的⼤⼩是4
+class A { int a; };
+int main(){
+  cout<<sizeof(A)<<endl;// 输出 4;
+  A a;
+  cout<<sizeof(a)<<endl;// 输出 4;
+  return 0;
+}
+只是⼀个int变量的⼤⼩——4字节
+只含有⼀个静态成员变量的类的⼤⼩是1
+class A { static int a; };
+int main(){
+  cout<<sizeof(A)<<endl;// 输出 1;
+  A a;
+  cout<<sizeof(a)<<endl;// 输出 1;
+  return 0;
+}
+静态成员存放在静态存储区，不占⽤类的⼤⼩, 普通函数也不占⽤类⼤⼩
+class A { static int a; int b; };;
+int main(){
+  cout<<sizeof(A)<<endl;// 输出 4;
+  A a;
+  cout<<sizeof(a)<<endl;// 输出 4;
+  return 0;
+}
+静态成员a不占⽤类的⼤⼩，所以类的⼤⼩就是b变量的⼤⼩ 即4个字节
+C++ 语⾔特性
+左值和右值的区别？左值引⽤和右值引⽤的区别，如何将左值转换成右
+
+左值：指表达式结束后依然存在的持久对象。
+右值：表达式结束就不再存在的临时对象。
+左值和右值的区别：左值持久，右值短暂
+右值引⽤和左值引⽤的区别：
+左值引⽤不能绑定到要转换的表达式、字⾯常量或返回右值的表达式。右值引⽤恰好相反，可以绑定到这类
+表达式，但不能绑定到⼀个左值上。
+右值引⽤必须绑定到右值的引⽤，通过 && 获得。右值引⽤只能绑定到⼀个将要销毁的对象上，因此可以⾃
+由地移动其资源。
+std::move 可以将⼀个左值强制转化为右值，继⽽可以通过右值引⽤使⽤该值，以⽤于移动语义。
+#include <iostream>
+using namespace std;
+void fun1(int& tmp)
+{
+  cout << "fun1(int& tmp):" << tmp << endl;
+}
+void fun2(int&& tmp)
+{
+  cout << "fun2(int&& tmp)" << tmp << endl;
+}
+int main()
+{
+  int var = 11;
+  fun1(12); // error: cannot bind non-const lvalue reference of type 'int&' to an rvalue
+of type 'int'
+  fun1(var);
+  fun2(1);
+}
+介绍移动语义
+移动语义通过右值引⽤（Rvalue References）和移动构造函数（Move Constructors）来优化对象在内存中的传递
+和处理，避免不必要的数据复制。
+传统的拷贝操作对于⼤型对象或资源密集型对象来说可能会有很⾼的开销，因为它们需要将对象的所有数据复制到
+新的对象中。移动语义的引⼊解决了这⼀问题，实现了对象资源的“移动”⽽⾮“复制”。
+
+右值引⽤（Rvalue References）：通过使⽤双引号&&声明右值引⽤，可以绑定到临时对象或右值，即那些将会被销毁的临时对象。右值引⽤允许我们对其资源进⾏移动操作⽽不是复制操作。
+T&& t = T(); // t为右值引⽤移动构造函数（Move Constructor）：移动构造函数是专门⽤于将对象资源从⼀个右值引⽤对象“移动”到另⼀个对象的构造函数。它通过将资源所有权从⼀个对象转移到另⼀个对象来避免不必要的数据复制，从⽽提⾼程序性能。
+// 移动构造函数示例T(T&& other) {// 将other对象的资源移动到当前对象}标记对象为右值（std::move）：使⽤std::move函数可以将⼀个对象标记为右值，以便可以调⽤移动构造函数⽽不是拷贝构造函数。
+T obj1;
+T obj2 = std::move(obj1); // 将obj1标记为右值，调⽤移动构造函数移动语义的应⽤可以在涉及对象所有权转移的情况下提⾼性能，特别是在动态内存管理和容器元素移动时。通过避免不必要的复制操作，移动语义使得代码更加⾼效和可维护，同时减少了资源的浪费。
+右值引⽤有什么作⽤？
+右值引⽤是C++11引⼊的特性，它是指对右值进⾏引⽤的⼀种⽅式。右值引⽤的作⽤主要有两个：
+可以通过右值引⽤来实现移动语义。移动语义可以在不进⾏深拷贝的情况下，将对象的资源所有权从⼀个对象转移到另⼀个对象，从⽽提⾼代码的效率。
+右值引⽤还可以⽤于完美转发。在函数模板中，通过使⽤右值引⽤类型的形参来接收参数，可以实现完美转发，即保持原参数的值类别（左值还是右值），将参数传递给另⼀个函数。
+std::move() 函数的实现原理是什么？
+std::move() 函数原型：
+
+template <typename T>
+typename remove_reference<T>::type&& move(T&& t) {
+    return static_cast<typename remove_reference<T>::type &&>(t);
+}
+说明：引⽤折叠原理
+右值传递给上述函数的形参 T&& 依然是右值，即 T&& && 相当于 T&&。
+左值传递给上述函数的形参 T&& 依然是左值，即 T&& & 相当于 T&。
+⼩结：通过引⽤折叠原理可以知道，move() 函数的形参既可以是左值也可以是右值。
+remove_reference 具体实现：
+//原始的，最通⽤的版本
+template <typename T>
+struct remove_reference {
+    typedef T type;  //定义 T 的类型别名为 type
+};
+//部分版本特例化，将⽤于左值引⽤和右值引⽤
+template <class T>
+struct remove_reference<T&> { //左值引⽤
+    typedef T type;
+};
+template <class T>
+struct remove_reference<T&&> { //右值引⽤
+    typedef T type;
+};
+//举例如下,下列定义的a、b、c三个变ᰁ都是int类型
+int i;
+remove_refrence<decltype(42)>::type a;             //使⽤原版本，
+remove_refrence<decltype(i)>::type  b;             //左值引⽤特例版本
+remove_refrence<decltype(std::move(i))>::type  b;  //右值引⽤特例版本
+举例：
+int var = 10;
+转化过程：
+1. std::move(var) => std::move(int&& &) => 折叠后 std::move(int&)
+2. 此时：T 的类型为 int&，typename remove_reference<T>::type 为 int，这⾥使⽤
+remove_reference 的左值引⽤的特例化版本
+3. 通过 static_cast 将 int& 强制转换为 int&&
+整个std::move被实例化如下：
+string&& move(int& t) {
+    return static_cast<int&&>(t);
+}
+
+std::move() 实现原理：
+利⽤引⽤折叠原理将右值经过 T&& 传递类型保持不变还是右值，⽽左值经过 T&& 变为普通的左值引⽤，以
+保证模板可以传递任意实参，且保持类型不变；
+然后通过 remove_refrence 移除引⽤，得到具体的类型 T；
+最后通过 static_cast<> 进⾏强制类型转换，返回 T&& 右值引⽤。
+如何判断结构体是否相等？能否⽤ memcmp 函数判断结构体相等？
+需要重载操作符 == 判断两个结构体是否相等，不能⽤函数 memcmp 来判断两个结构体是否相等，因为 memcmp
+函数是逐个字节进⾏⽐较的，⽽结构体存在内存空间中保存时存在字节对齐，字节对齐时补的字节内容是随机的，
+会产⽣垃圾值，所以⽆法⽐较。
+利⽤运算符重载来实现结构体对象的⽐较：
+struct A
+{
+    char c;
+    int val;
+    A(char c_tmp, int tmp) : c(c_tmp), val(tmp) {}
+friend bool operator==(const A &tmp1, const A &tmp2); //  友元运算符᯿载函数
+};
+bool operator==(const A &tmp1, const A &tmp2)
+{
+    return (tmp1.c == tmp2.c && tmp1.val == tmp2.val);
+}
+int main()
+{
+    A ex1('a', 90), ex2('b', 80);
+    if (ex1 == ex2)
+        cout << "ex1 == ex2" << endl;
+    else
+        cout << "ex1 != ex2" << endl; // 输出
+    return 0;
+}
+
+什么是模板？如何实现？
+模板：创建类或者函数的蓝图或者公式，分为函数模板和类模板。
+实现⽅式：模板定义以关键字 template 开始，后跟⼀个模板参数列表。
+模板参数列表不能为空；
+模板类型参数前必须使⽤关键字 class 或者 typename，在模板参数列表中这两个关键字含义相同，可互换使
+template <typename T, typename U, ...>
+函数模板：通过定义⼀个函数模板，可以避免为每⼀种类型定义⼀个新函数。
+对于函数模板⽽⾔，模板类型参数可以⽤来指定返回类型或函数的参数类型，以及在函数体内⽤于变量声明
+或类型转换。
+函数模板实例化：当调⽤⼀个模板时，编译器⽤函数实参来推断模板实参，从⽽使⽤实参的类型来确定绑定
+到模板参数的类型。
+#include <iostream>
+using namespace std;
+template <typename T>
+T add_fun(const T & tmp1, const T & tmp2) {
+    return tmp1 + tmp2;
+}
+int main() {
+    int var1, var2;
+    cin >> var1 >> var2;
+    cout << add_fun(var1, var2);
+
+    double var3, var4;
+    cin >> var3 >> var4;
+    cout << add_fun(var3, var4);
+    return 0;
+}
+类模板：类似函数模板，类模板以关键字 template 开始，后跟模板参数列表。但是，编译器不能为类模板推断模板
+参数类型，需要在使⽤该类模板时，在模板名后⾯的尖括号中指明类型。
+#include <iostream>
+using namespace std;
+template <typename T>
+class Complex {
+public:
+    //构造函数
+    Complex(T a, T b) {
+        this->a = a;
+        this->b = b;
+    }
+
+//运算符᯿载
+    Complex<T> operator+(Complex &c) {
+        Complex<T> tmp(this->a + c.a, this->b + c.b);
+        cout << tmp.a << " " << tmp.b << endl;
+        return tmp;
+    }
+private:
+    T a;
+    T b;
+};
+int main() {
+    Complex<int> a(10, 20);
+    Complex<int> b(20, 30);
+    Complex<int> c = a + b;
+    return 0;
+}
+函数模板和类模板的区别？
+实例化⽅式不同：函数模板实例化由编译程序在处理函数调⽤时⾃动完成，类模板实例化需要在程序中显式
+指定。
+实例化的结果不同：函数模板实例化后是⼀个函数，类模板实例化后是⼀个类。
+默认参数：类模板在模板参数列表中可以有默认参数。
+特化：函数模板只能全特化；⽽类模板可以全特化，也可以偏特化。
+调⽤⽅式不同：函数模板可以隐式调⽤，也可以显式调⽤；类模板只能显式调⽤。
+函数模板调⽤⽅式举例：
+#include <iostream>
+using namespace std;
+template <typename T>
+T add_fun(const T & tmp1, const T & tmp2) {
+    return tmp1 + tmp2;
+}
+int main() {
+    int var1, var2;
+    cin >> var1 >> var2;
+    cout << add_fun<int>(var1, var2); // 显式调⽤
+
+    double var3, var4;
+    cin >> var3 >> var4;
+    cout << add_fun(var3, var4); // 隐式调⽤
+    return 0;
+}
+
+什么是可变参数模板？
+可变参数模板：接受可变数⽬参数的模板函数或模板类。将可变数⽬的参数被称为参数包，包括模板参数包和函数
+参数包。
+模板参数包：表⽰零个或多个模板参数；
+函数参数包：表⽰零个或多个函数参数。
+⽤省略号来指出⼀个模板参数或函数参数表⽰⼀个包，在模板参数列表中，class… 或 typename… 指出接下来的参
+数表⽰零个或多个类型的列表；⼀个类型名后⾯跟⼀个省略号表⽰零个或多个给定类型的⾮类型参数的列表。当需
+要知道包中有多少元素时，可以使⽤ sizeof… 运算符。
+template <typename T, typename... Args> // Args 是模板参数包
+void foo(const T &t, const Args&... rest); // 可变参数模板，rest 是函数参数包
+#include <iostream>
+using namespace std;
+template <typename T>
+void print_fun(const T &t) {
+    cout << t << endl; // 最后⼀个元素
+}
+template <typename T, typename... Args>
+void print_fun(const T &t, const Args &...args) {
+    cout << t << " ";
+    print_fun(args...);
+}
+int main() {
+    print_fun("Hello", "wolrd", "!");
+    return 0;
+}
+/*运⾏结果：
+Hello wolrd !
+*/
+说明：可变参数函数通常是递归的，第⼀个版本的 print_fun 负责终⽌递归并打印初始调⽤中的最后⼀个实参。第
+⼆个版本的 print_fun 是可变参数版本，打印绑定到 t 的实参，并⽤来调⽤⾃⾝来打印函数参数包中的剩余值。
+C++ STL
+
+C++ STL（标准模板库）提供了多种容器，⽤于存储和管理数据，这些容器可分为序列式容器、关联式容器和容器适配器三⼤类，各⾃适⽤于不同场景：
+序列式容器：按元素插⼊顺序存储，元素位置与插⼊顺序相关，不⾃动排序。
+vector：动态数组，内存连续，⽀持随机访问（[] 或 at()），优点尾插 / 尾删效率⾼（O (1)），适合频繁访问元素的场景。缺点是中间插⼊ / 删除效率低（O (n)），扩容时可能重新分配内存。
+deque：双端队列，内存分段连续，⽀持⾸尾⾼效操作。优点头插 / 头删、尾插 / 尾删效率均为 O (1)，可随机访问，适合场景需要在两端频繁操作的场景（如实现队列、栈）。
+list：双向链表，元素通过指针连接，内存不连续。优点任意位置插⼊ / 删除效率⾼（O (1)，只需修改指针）。缺点不⽀持随机访问（访问元素需遍历，O (n)），内存开销较⼤。
+array：固定⼤⼩数组（C++11 新增），编译时确定⼤⼩，内存连续，⽐原⽣数组更安全（⽀持边界检查），但⼤⼩不可变。
+关联式容器：元素按键（key） 排序存储，⽀持快速查找（通常 O (log n)），分为有序和⽆序两类。
+有序关联容器（基于红⿊树实现）
+set：存储唯⼀键值，元素⾃动按键升序排序，键即值（key=value）。适合场景需要去重且有序的数据集合（如存储不重复的 ID 并排序）。
+multiset：与 set 类似，但允许键值重复，其他特性相同。
+map：存储键值对（key-value），键唯⼀且⾃动排序，通过键快速查找值。适合场景键值映射场景（如字典、配置表）。
+multimap：与 map 类似，但允许键重复（⼀个键可对应多个值）。
+⽆序关联容器（C++11 新增，基于哈希表实现）
+unordered_set / unordered_multiset：功能同 set / multiset，但元素⽆序，通过哈希表实现，查找、插⼊、删除平均效率更⾼（O (1)）。适合场景对顺序⽆要求，但需要快速增删查的场景。
+unordered_map / unordered_multimap：功能同 map / multimap，⽆序，基于哈希表，平均操作效率 O
+(1)。
+
+容器适配器：基于其他容器实现，封装特定接⼜，提供受限功能。
+stack：栈，遵循 “后进先出（LIFO）”，仅⽀持在顶部插⼊ / 删除 / 访问元素，默认基于 deque 实现，也可指定 vector 或 list 作为底层容器。
+queue：队列，遵循 “先进先出（FIFO）”，仅⽀持在尾部插⼊、头部删除。默认基于 deque 实现，也可指定 list 作为底层容器。
+priority_queue：**优先队列，元素按优先级⾃动排序（默认最⼤元素在顶部），插⼊ / 删除效率 O (log
+n)。默认基于 vector 实现，底层⽤堆结构维护优先级。
+vector中push_back和emplace_back的区别？
+push_back() 向容器尾部添加元素时，⾸先会创建这个元素，然后再将这个元素拷贝或者移动到容器中（如果是拷贝的话，事后会⾃⾏销毁先前创建的这个元素）；
+⽽emplace_back() 在实现时，则是直接在容器尾部创建这个元素，省去了拷贝或移动元素的过程。
+C++  的map是线程安全的么？
+不是线程安全的。如果多个线程同时对 std::map 进⾏操作（尤其是写操作，如插⼊、删除、修改元素），可能会导致未定义⾏为（例如数据损坏、迭代器失效、程序崩溃等）。
+具体来说，线程不安全主要体现在：
+1. 并发写操作：多个线程同时执⾏插⼊（insert）、删除（erase）或修改（如 operator[] 赋值）时，会破坏 std::map 内部的红⿊树结构（有序关联容器的底层实现），导致数据错乱。
+2. 读写并发：即使⼀个线程读、另⼀个线程写，也可能出现问题。例如，读线程正在遍历 map 时，写线程修改了结构，可能导致读线程的迭代器失效，触发不可预知的错误。
+3. ⽆内置同步机制：std::map 没有提供任何锁（如互斥量）或原⼦操作来保证多线程安全，所有同步逻辑需要开发者⼿动实现。
+如果要多线程安全使⽤map，需通过外部同步机制保证线程安全，常见⽅式：
+加锁保护：使⽤ std::mutex 或 std::lock_guard 等同步⼯具，确保同⼀时间只有⼀个线程能访问或修改map。例如：
+
+#include <map>
+#include <mutex>
+std::map<int, int> my_map;
+std::mutex mtx;  // 互斥锁
+// 线程安全的插⼊操作
+void safe_insert(int key, int value) {
+    std::lock_guard<std::mutex> lock(mtx);  // ⾃动加锁/解锁
+    my_map[key] = value;
+}
+// 线程安全的查找操作
+int safe_find(int key) {
+    std::lock_guard<std::mutex> lock(mtx);
+    auto it = my_map.find(key);
+    return (it != my_map.end()) ? it->second : -1;
+}
+使⽤线程安全的替代容器：某些库（如 C++17 后的 concurrent_unordered_map ⾮标准扩展，或第三⽅库
+如 Intel TBB）提供了线程安全的哈希表 / 映射容器，可减少⼿动加锁的开销。
+unordered_map的底层结构是什么？
+底层结构基于哈希表实现。
+
+std::unordered_map 内部维护了⼀个哈希桶数组，数组中的每个元素称为⼀个哈希桶。每个哈希桶可以存储⼀个或多个键值对。当多个键通过哈希函数计算得到相同的索引时，就会发⽣哈希冲突。
+std::unordered_map 通常使⽤链地址法来解决哈希冲突。在链地址法中，每个哈希桶是⼀个链表，当发⽣哈希冲突时，新的键值对会被插⼊到对应的链表或容器中。
+C++容器可以⼀边遍历⼀边插⼊吗？
+当处理vector,string,deque时，当在⼀个循环中可能增加或移除元素时，要考虑到迭代器可能会失效的问题。
+vector插⼊的时候：
+当插⼊(push_back)⼀个元素后，end操作返回的迭代器肯定失效；
+当插⼊(push_back)⼀个元素后，如果vector的capacity发⽣了改变，则需要重新加载整个容器，此时first和end操作返回的迭代器都会失效；
+list插⼊的时候：
+插⼊操作(insert)和接合操作(splice)不会造成原有的list迭代器失效，deque插⼊的时候：
+在deque容器⾸部或者尾部插⼊元素，不会使得任何迭代器失效；
+在deque容器的任何其他位置进⾏插⼊或删除操作都将使指向该容器元素的所有迭代器失效；
+set和map插⼊的时候：
+与list相同，当对其进⾏insert或者erase操作时，操作之前的所有迭代器，在操作完成之后都依然有效，但被删除元素的迭代器失效。
+使⽤迭代器怎么删除⼀个元素？
+顺序容器（序列式容器，⽐如vector、deque）删除元素的⽅式：erase迭代器不仅使所指向被删除的迭代器失效，⽽且使被删元素之后的所有迭代器失效(list除外)，所以不能使⽤erase(it++)的⽅式，但是erase的返回值是下⼀个有效迭代器：It = c.erase(it);
+
+std::vector<int> arrayInt;
+...
+std::vector<int>::iterator it = arrayInt.begin();
+while (it != arrayInt.end())
+{
+    if (...)
+    {
+        // 需要注意的是，因为顺序式容器会使本身和后⾯的元素迭代器都失效，所以不能简单的++操作
+        // 顺序式容器的erase()会返回紧随被删除元素的下⼀个元素的有效迭代器（节点式容器的erase()的返回
+值是void）
+        it = arrayInt.erase(it);
+    }
+    else
+    {
+        it++;
+    }
+}
+关联容器(关联式容器，⽐如map、set、multimap、multiset等) 删除元素的⽅式：erase迭代器只是被删除元素的迭
+代器失效，但是返回值是void，所以要采⽤erase(it++)的⽅式删除迭代器；c.erase(it++)
+std::map<int, struct> mapInfo;
+...
+std::map<int, struct>::iterator it = mapInfo.begin();
+while (it != mapInfo.end())
+{
+    if (...)
+    {
+        // 删除节点的前，对迭代器进⾏后移的操作，因为其他元素不会失效
+        mapInfo.erase(it++);
+    }
+    else
+    {
+        it++;
+    }
+}
+stl迭代器的失效情况你知道哪些？
+序列式容器（vector、deque），迭代器失效的情况
+当在 vector 中插⼊元素时，如果插⼊操作导致容器的内存重新分配（即插⼊后容器的容量不⾜，需要重新分配更
+⼤的内存空间），那么所有指向 vector 的迭代器、指针和引⽤都会失效。因为重新分配内存后，元素会被移动到
+新的内存位置，例⼦代码：
+
+#include <iostream>
+#include <vector>
+int main() {
+    std::vector<int> vec = {1, 2, 3};
+    auto it = vec.begin();
+    vec.push_back(4); // 可能导致内存᯿新分配
+    // 此时 it 可能已经失效
+    // std::cout << *it << std::endl; // 未定义⾏为
+    return 0;
+}
+当在 vector 中删除元素时，指向被删除元素的迭代器、指针和引⽤会失效，并且指向删除位置之后的元素的迭代
+器、指针和引⽤也会失效。代码如下：
+#include <iostream>
+#include <vector>
+int main() {
+    std::vector<int> vec = {1, 2, 3};
+    auto it = vec.begin() + 1;
+    vec.erase(vec.begin()); // 删除第⼀个元素
+    // 此时 it 失效
+    // std::cout << *it << std::endl; // 未定义⾏为
+    return 0;
+}
+在 deque 的中间插⼊元素时，所有迭代器、指针和引⽤都会失效，还有在 deque 的头部或尾部插⼊元素时，指向元
+素的迭代器、指针和引⽤不会失效，但如果插⼊操作导致内存重新分配，那么迭代器可能会失效。
+#include <iostream>
+#include <deque>
+int main() {
+    std::deque<int> deq = {1, 2, 3};
+    auto it = deq.begin() + 1;
+    deq.insert(deq.begin() + 1, 4); // 在中间插⼊元素
+    // 此时 it 失效
+    // std::cout << *it << std::endl; // 未定义⾏为
+    return 0;
+}
+
+删除 deque 中间的元素时，所有迭代器、指针和引⽤都会失效，还有删除 deque 头部或尾部的元素时，指向被删除
+元素的迭代器、指针和引⽤会失效。
+#include <iostream>
+#include <deque>
+int main() {
+    std::deque<int> deq = {1, 2, 3};
+    auto it = deq.begin() + 1;
+    deq.erase(deq.begin() + 1); // 删除中间元素
+    // 此时 it 失效
+    // std::cout << *it << std::endl; // 未定义⾏为
+    return 0;
+}
+关联式容器（set、map），迭代器失效的情况
+set 在插⼊元素不会使任何迭代器、指针和引⽤失效，因为关联式容器使⽤红⿊树等平衡⼆叉搜索树实现，插⼊操
+作只是在树中添加新节点，不会影响其他节点的内存位置。
+不过指向被删除元素的迭代器、指针和引⽤会失效，其他迭代器、指针和引⽤不会失效。
+#include <iostream>
+#include <set>
+int main() {
+    std::set<int> s = {1, 2, 3};
+    auto it = s.begin();
+    auto it_to_delete = s.find(2);
+    s.erase(it_to_delete);
+    // 此时 it_to_delete 失效
+    // std::cout << *it_to_delete << std::endl; // 未定义⾏为
+    std::cout << *it << std::endl; // 正常输出
+    return 0;
+}
+map 在插⼊元素不会使任何迭代器、指针和引⽤失效，原因与 set 。但是指向被删除元素的迭代器、指针和引⽤会
+失效，其他迭代器、指针和引⽤不会失效。
+
+#include <iostream>
+#include <map>
+int main() {
+    std::map<int, int> m = {{1, 10}, {2, 20}, {3, 30}};
+    auto it = m.begin();
+    auto it_to_delete = m.find(2);
+    m.erase(it_to_delete);
+    // 此时 it_to_delete 失效
+    // std::cout << it_to_delete->second << std::endl; // 未定义⾏为
+    std::cout << it->second << std::endl; // 正常输出
+    return 0;
+}
+链表式容器（list），迭代器失效
+在 list 插⼊元素不会使任何迭代器、指针和引⽤失效，因为链表的插⼊操作只是修改节点的指针，不会影响其他
+节点的内存位置。但是，指向被删除元素的迭代器、指针和引⽤会失效，其他迭代器、指针和引⽤不会失效。
+#include <iostream>
+#include <list>
+int main() {
+    std::list<int> lst = {1, 2, 3};
+    auto it = lst.begin();
+    auto it_to_delete = ++lst.begin();
+    lst.erase(it_to_delete);
+    // 此时 it_to_delete 失效
+    // std::cout << *it_to_delete << std::endl; // 未定义⾏为
+    std::cout << *it << std::endl; // 正常输出
+    return 0;
+}
+STL 容器中优先级队列 priority_queue 的底层原理
+priority_queue 优先级队列之所以总能保证优先级最⾼的元素位于队头，最重要的原因是其底层采⽤堆数据结构存
+储结构。
+
+有读者可能会问，priority_queue 底层不是采⽤ vector 或 deque 容器存储数据吗，这⾥又说使⽤堆结构存储数据，它们之间不冲突吗？显然，它们之间是不冲突的。
+priority_queue 底层采⽤ vector 或 deque 容器存储数据和采⽤堆数据结构是不冲突的。
+⾸先，vector 和 deque 是⽤来存储元素的容器，⽽堆是⼀种数据结构，其本⾝⽆法存储数据，只能依附于某个存储介质，辅助其组织数据存储的先后次序。
+其次，priority_queue 底层采⽤ vector 或者 deque 作为基础容器，这⽏庸置疑。但由于 vector 或 deque 容器并没有提供实现 priority_queue 容器适配器 “First in,Largest out” 特性的功能，因此 STL 选择使⽤堆来重新组织 vector或 deque 容器中存储的数据，从⽽实现该特性。
+简单的理解堆，它在是完全⼆叉树的基础上，要求树中所有的⽗节点和⼦节点之间，都要满⾜既定的排序规则：
+如果排序规则为从⼤到⼩排序，则表⽰堆的完全⼆叉树中，每个⽗节点的值都要不⼩于⼦节点的值，这种堆通常称为⼤顶堆；
+如果排序规则为从⼩到⼤排序，则表⽰堆的完全⼆叉树中，每个⽗节点的值都要不⼤于⼦节点的值，这种堆通常称为⼩顶堆；
+下图展⽰了⼀个由 {10,20,15,30,40,25,35,50,45} 这些元素构成的⼤顶堆和⼩顶堆。其中经⼤顶堆组织后的数据先后次序变为 {50,45,40,20,25,35,30,10,15}，⽽经⼩顶堆组织后的数据次序为{10,20,15,25,50,30,40,35,45}。
+可以看到，⼤顶堆中，每个⽗节点的值都不⼩于⼦节点；同样在⼩顶堆中，每个⽗节点的值都不⼤于⼦节点。但需要注意的是，⽆论是⼤顶堆还是⼩顶堆，同⼀⽗节点下⼦节点的次序是不做规定的，这也是经⼤顶堆或⼩顶堆组织后的数据整体依然⽆序的原因。
+
+可以确定的⼀点是，⽆论是通过⼤顶堆或者⼩顶堆，总可以筛选出最⼤或最⼩的那个元素（优先级最⼤），并将其移⾄序列的开头，此功能也正是 priority_queue 容器适配器所需要的。
+双向队列底层是如何实现的？
+vector底层采⽤的是⼀个数组来实现，list底层采⽤的是⼀个环形的双向链表实现，⽽deque则采⽤的是两者相结合，所谓结合，并不是两种数据结构的结合，⽽是某些性能上的结合。我们知道， vector⽀持随机访问，⽽list⽀持常量时间的删除，deque⽀持的是随机访问以及⾸尾元素的插⼊删除 。
+deque与vector的最⼤差异，⼀是deque允许常数时间内对起头端进⾏元素的插⼊和删除，⼆是deque没有所谓的容量概念，因为它是以分段连续空间组合⽽成，随时可以增加⼀段新的空间并连接起来。换句话说，像vector那样因旧空间不⾜⽽重新配置更⼤空间，复制元素，释放原空间的事情，deque是不会出现的。也因此，deque不需要提供所谓的空间保留。
+双端队列deque是⼀种双向开⼜的存储空间分段连续的数据结构，每段数据空间内部是连续的，⽽每段数据空间之间则不⼀定连续，如下图所⽰：
+
+上图的deque有四段数据空间，这些空间都是程序运⾏过程中在堆上动态分配的。中控器（或叫map）保存着⼀组指针，每个指针指向⼀段数据空间的起始位置，通过中控器可以找到所有的数据空间。如果中控器的数据空间满了，会重新申请⼀块更⼤的空间，并将中控器的所有指针拷贝到新空间中。
+如上图所⽰，deque是由⼀段⼀段的定量连续空间构造。⼀旦有必要在deque的前端或尾端增加新空间，便配置⼀段连续空间，串接在整个deque的头部或尾部。
+
+deque采⽤⼀块所谓的map（不是STL的map容器）作为主控，这⾥的map也是⼀块连续空间，其中每个元素为⼀个节点（也是deque的迭代器），指向另⼀段较⼤的连续线性空间，称为缓冲区，缓冲区才是deque的储存空间主Std::sort的底层是怎么实现的？
+std::sort主要是三种算法的结合体：插⼊排序，快速排序，堆排序。
+
+时间复杂度O(N*N)
+当数据量很少时，效率⽐较⾼。
+当数据量⽐较⼤时，时间复杂度⽐较⾼。
+平均O(NlogxN)，最坏O(NxN)
+⼤部分时候性能⽐较好。
+算法时间复杂度不稳定，数据量⼤时递归深度很⼤，影响程序⼯作效率。
+O(N*logN)
+算法时间复杂度稳定，⽐较⼩，适合数据量⽐较⼤的排序。
+堆排序在建堆和调整堆的过程中会产⽣⽐较⼤的开销，数据量少的时候不适⽤。
+std::sort 根据上⽂提到的⼏种算法的优缺点，对排序算法进⾏整合。
+1. 快速排序，递归排序到⼀定深度后，数据已经被分为多个⼦区域，⼦区域⾥⾯的数据可能是⽆序的，但是⼦区域之间已经是有序了。
+2. 在这多个⼦区域⾥，如果某个⼦区域数据个数⼤于阈值（16），采⽤堆排序，使得某个⼦区域内部有序。
+3. 剩下的没有被堆排序的⼩区域，数据量都是⼩于阈值的，最后整个数据区域采⽤插⼊排序。
+
+1. std::sort 采⽤的是分治思维，先采⽤快速排序，将整个区域分成多个⼦区域，每个⼦区域内部根据数据量采⽤不同算法。
+2. 分治后，各个⼦区域局部有序后再通过整个区域进⾏排序。
+C++智能指针介绍⼀下智能指针？
+在C++中，有三种常⽤的智能指针：std::unique_ptr、std::shared_ptr和std::weak_ptr。
+std::unique_ptr：std::unique_ptr是⼀种独占所有权的智能指针。它通过使⽤独占所有权的⽅式来管理资源，只能有⼀个std::unique_ptr指向同⼀个对象或数组。当std::unique_ptr超出作⽤域或被显式释放时，它会⾃动删除所管理的对象或数组。它通常⽤于表⽰独占的资源所有权，如动态分配的单个对象或数组。
+std::shared_ptr：std::shared_ptr是⼀种共享所有权的智能指针。它可以有多个std::shared_ptr指向同⼀个对象，通过引⽤计数来管理资源的⽣命周期。只有当最后⼀个std::shared_ptr超出作⽤域或被显式释放时，资
+
+源才会被删除。std::shared_ptr允许多个指针共享对同⼀资源的访问，通常⽤于表⽰共享的资源所有权。
+std::weak_ptr：std::weak_ptr是⼀种弱引⽤的智能指针。它可以指向由std::shared_ptr管理的对象，但不会
+增加引⽤计数。std::weak_ptr主要⽤于解决std::shared_ptr的循环引⽤问题，通过std::weak_ptr.lock()⽅法
+可以获取⼀个有效的std::shared_ptr来访问被管理的对象。
+在哪些场景下会应⽤智能指针？
+我⾃⼰是在在动态内存管理中，使⽤智能指针可以避免⼿动管理内存的⿇烦和出错风险。
+shared_ptr的作⽤是什么？
+在传统的 C++ 编程中，使⽤ new 操作符分配的内存需要⼿动使⽤ delete 操作符释放，若忘记释放或者在异常情况
+下⽆法执⾏ delete 操作，就会造成内存泄漏。
+std::shared_ptr 可以⾃动处理内存的释放，当不再有 std::shared_ptr 指向该对象时，对象的内存会被⾃动释
+std::shared_ptr ⽀持多个 std::shared_ptr 实例共享同⼀个对象的所有权。它通过引⽤计数机制来实现这⼀
+点，每个 std::shared_ptr 都会维护⼀个引⽤计数，记录有多少个 std::shared_ptr 共享同⼀个对象。当引⽤计
+数变为 0 时，对象的内存会被释放。
+#include <iostream>
+#include <memory>
+class MyClass {
+public:
+    MyClass() { std::cout << "MyClass constructor" << std::endl; }
+    ~MyClass() { std::cout << "MyClass destructor" << std::endl; }
+};
+int main() {
+    std::shared_ptr<MyClass> ptr1 = std::make_shared<MyClass>();
+    std::shared_ptr<MyClass> ptr2 = ptr1; // 共享所有权
+    std::cout << "Use count: " << ptr1.use_count() << std::endl; // 输出 2
+    ptr2.reset(); // 释放 ptr2 的所有权
+    std::cout << "Use count: " << ptr1.use_count() << std::endl; // 输出 1
+    // 当 ptr1 离开作⽤域时，MyClass 对象的内存会被释放
+    return 0;
+}
+
+在这个例⼦中，ptr1 和 ptr2 共享同⼀个 MyClass 对象的所有权，引⽤计数变为 2。当调⽤ ptr2.reset() 时，
+ptr2 释放了对对象的所有权，引⽤计数减为 1。当 ptr1 离开作⽤域时，引⽤计数变为 0，对象的内存被释放。
+weak_ptr的作⽤是什么？如何和shared_ptr结合使⽤？
+std::weak_ptr 主要⽤于辅助 std::shared_ptr 进⾏内存管理，解决 std::shared_ptr 可能存在的循环引⽤问
+题，同时还可以⽤于观察 std::shared_ptr 所管理对象的⽣命周期。
+当两个或多个 std::shared_ptr 相互引⽤形成循环时，会导致引⽤计数永远不会降为 0，从⽽造成内存泄漏。
+std::weak_ptr 不会增加所指向对象的引⽤计数，因此可以打破这种循环引⽤。
+#include <iostream>
+#include <memory>
+class B;
+class A {
+public:
+    std::shared_ptr<B> b_ptr;
+    ~A() { std::cout << "A destructor" << std::endl; }
+};
+class B {
+public:
+    std::weak_ptr<A> a_ptr;  // 使⽤ std::weak_ptr 打破循环引⽤
+    ~B() { std::cout << "B destructor" << std::endl; }
+};
+int main() {
+    std::shared_ptr<A> a = std::make_shared<A>();
+    std::shared_ptr<B> b = std::make_shared<B>();
+    a->b_ptr = b;
+    b->a_ptr = a;
+    return 0;
+}
+在上述代码中，如果 B 类中的 a_ptr 也使⽤ std::shared_ptr，就会形成循环引⽤，导致 A 和 B 对象的内存⽆法
+释放。使⽤ std::weak_ptr 后，b->a_ptr 不会增加 A 对象的引⽤计数，当 main 函数结束时，a 和 b 的引⽤计数
+降为 0，A 和 B 对象的内存会被正确释放。
+另外，std::weak_ptr 可以⽤于观察 std::shared_ptr 所管理对象的⽣命周期。通过 std::weak_ptr 的
+expired() ⽅法可以检查所指向的对象是否已经被释放。
+#include <iostream>
+#include <memory>
+
+int main() {
+    std::shared_ptr<int> shared = std::make_shared<int>(42);
+    std::weak_ptr<int> weak = shared;
+if (!weak.expired()) {
+        std::cout << "Object is still alive." << std::endl;
+    }
+shared.reset();
+    if (weak.expired()) {
+        std::cout << "Object has been destroyed." << std::endl;
+    }
+在这个例⼦中，weak 观察 shared 所管理的对象。当 shared 释放对象后，weak.expired() 返回 true，表⽰对象
+已经被销毁。
+智能指针会造成内存泄漏吗？
+会的，⽐如循环引⽤场景，在多个shared_ptr形成循环引⽤，资源将⽆法释放。
+std::shared_ptr：多个shared_ptr对象可以共享同⼀个资源的所有权，它们会维护⼀个引⽤计数。只有当引⽤计数为
+零时，才会释放资源。这种智能指针的内存管理是⾃动的，因此可以帮助我们避免显式地释放内存或出现内存泄漏
+的情况。
+例如：
+std::shared_ptr<int> sharedPtr1 = std::make_shared<int>(10);
+std::shared_ptr<int> sharedPtr2 = sharedPtr1;
+sharedPtr1.reset();  // 不会导致内存泄漏，资源仍由sharedPtr2管理
+sharedPtr2.reset();  // 资源被释放
+在使⽤std::shared_ptr时，需要注意循环引⽤的情况。如果两个或多个shared_ptr对象相互引⽤，形成循环依赖，它
+们的引⽤计数永远不会达到零，资源将⽆法释放，从⽽导致内存泄漏。
+针对这个问题，可以使⽤ weak_ptr 弱引⽤来解决这个问题。weak_ptr是⽤来监视shared_ptr的⽣命周期，它不管
+理shared_ptr内部的指针，它的拷贝的析构都不会影响引⽤计数，纯粹是作为⼀个旁观者监视shared_ptr中管理的
+资源是否存在，可以⽤来返回this指针和解决循环引⽤问题。
+
+⼀个 unique_ptr 怎么赋值给另⼀个 unique_ptr 对象？
+借助 std::move() 可以实现将⼀个 unique_ptr 对象赋值给另⼀个 unique_ptr 对象，其⽬的是实现所有权的转移。
+也可以让当前unique_ptr调⽤release释放对ptr控制权，然后在另⼀个unique_ptr获取控制权。
+// A 作为⼀个类
+std::unique_ptr<A> ptr1(new A());
+std::unique_ptr<A> ptr2 = std::move(ptr1);
+std::unique_ptr<A> ptr3(ptr2.release());
+使⽤智能指针会出现什么问题？怎么解决？
+智能指针可能出现的问题：循环引⽤
+在如下例⼦中定义了两个类 Parent、Child，在两个类中分别定义另⼀个类的对象的共享指针，由于在程序结束
+后，两个指针相互指向对⽅的内存空间，导致内存⽆法释放。
+#include <iostream>
+#include <memory>
+class Child;
+class Parent;
+class Parent {
+private:
+    shared_ptr<Child> ChildPtr;
+public:
+    void setChild(shared_ptr<Child> child) {
+        this->ChildPtr = child;
+    }
+void doSomething() {
+        if (this->ChildPtr.use_count()) {
+~Parent() {
+    }
+};
+class Child {
+private:
+    shared_ptr<Parent> ParentPtr;
+public:
+    void setPartent(shared_ptr<Parent> parent) {
+
+this->ParentPtr = parent;
+    }
+    void doSomething() {
+        if (this->ParentPtr.use_count()) {
+}
+    }
+    ~Child() {
+    }
+};
+int main() {
+    weak_ptr<Parent> wpp;
+    weak_ptr<Child> wpc;
+    {
+        shared_ptr<Parent> p(new Parent);
+        shared_ptr<Child> c(new Child);
+        p->setChild(c);
+        c->setPartent(p);
+        wpp = p;
+        wpc = c;
+        cout << p.use_count() << endl; // 2
+        cout << c.use_count() << endl; // 2
+    }
+    cout << wpp.use_count() << endl;  // 1
+    cout << wpc.use_count() << endl;  // 1
+    return 0;
+}
+循环引⽤的解决⽅法： weak_ptr
+循环引⽤：该被调⽤的析构函数没有被调⽤，从⽽出现了内存泄漏。
+weak_ptr 对被 shared_ptr 管理的对象存在⾮拥有性（弱）引⽤，在访问所引⽤的对象前必须先转化为
+shared_ptr；
+weak_ptr ⽤来打断 shared_ptr 所管理对象的循环引⽤问题，若这种环被孤⽴（没有指向环中的外部共享指
+针），shared_ptr 引⽤计数⽆法抵达 0，内存被泄露；令环中的指针之⼀为弱指针可以避免该情况；
+weak_ptr ⽤来表达临时所有权的概念，当某个对象只有存在时才需要被访问，⽽且随时可能被他⼈删除，
+可以⽤ weak_ptr 跟踪该对象；需要获得所有权时将其转化为 shared_ptr，此时如果原来的 shared_ptr 被销
+毁，则该对象的⽣命期被延长⾄这个临时的 shared_ptr 同样被销毁。
+#include <iostream>
+#include <memory>
+class Child;
+class Parent;
+
+class Parent {
+private:
+    //shared_ptr<Child> ChildPtr;
+    weak_ptr<Child> ChildPtr;
+public:
+    void setChild(shared_ptr<Child> child) {
+        this->ChildPtr = child;
+    }
+void doSomething() {
+        //new shared_ptr
+        if (this->ChildPtr.lock()) {
+~Parent() {
+    }
+};
+class Child {
+private:
+    shared_ptr<Parent> ParentPtr;
+public:
+    void setPartent(shared_ptr<Parent> parent) {
+        this->ParentPtr = parent;
+    }
+    void doSomething() {
+        if (this->ParentPtr.use_count()) {
+}
+    }
+    ~Child() {
+    }
+};
+int main() {
+    weak_ptr<Parent> wpp;
+    weak_ptr<Child> wpc;
+    {
+        shared_ptr<Parent> p(new Parent);
+        shared_ptr<Child> c(new Child);
+        p->setChild(c);
+        c->setPartent(p);
+        wpp = p;
+        wpc = c;
+        cout << p.use_count() << endl; // 2
+        cout << c.use_count() << endl; // 1
+    }
+    cout << wpp.use_count() << endl;  // 0
+    cout << wpc.use_count() << endl;  // 0
+    return 0;
+}
+
+C++内存管理虚拟内存介绍⼀下第⼀，虚拟内存可以使得进程对运⾏内存超过物理内存⼤⼩，因为程序运⾏符合局部性原理，CPU 访问内存会有很明显的重复访问的倾向性，对于那些没有被经常使⽤到的内存，我们可以把它换出到物理内存之外，⽐如硬盘上的 swap 区域。
+第⼆，由于每个进程都有⾃⼰的页表，所以每个进程的虚拟内存空间就是相互独⽴的。进程也没有办法访问其他进程的页表，所以这些页表是私有的，这就解决了多进程之间地址冲突的问题。
+第三，页表⾥的页表项中除了物理地址之外，还有⼀些标记属性的⽐特，⽐如控制⼀个页的读写权限，标记该页是否存在等。在内存访问⽅⾯，操作系统提供了更好的安全性。
+虚拟内存⽤户态的地址空间怎么分配的⽤户态地址空间是⼀块连续的虚拟地址范围（⽐如 32 位系统通常是 0~3GB，64 位系统范围更⼤），按 “从低到⾼”分成⼏块，每块有专门⽤途，互不⼲扰。
+
+代码段，包括⼆进制可执⾏代码;
+数据段，包括已初始化的静态常量和全局变量;
+BSS 段，包括未初始化的静态变量和全局变量;
+堆段，包括动态分配的内存，从低地址开始向上增长;
+⽂件映射段，包括动态库、共享内存等栈段，包括局部变量和函数调⽤的上下⽂等，⽐如函数⾥定义的int x = 5，就在栈⾥。栈的⼤⼩是固定的，⼀般是 8MB 。当然系统也提供了参数，以便我们⾃定义⼤⼩;
+C++中的内存分区有哪些？
+在C++中，内存主要分为以下五个区域：
+
+栈区（Stack）：由编译器⾃动分配释放，存放函数的参数值，局部变量等。其操作⽅式类似于数据结构中的堆区（Heap）：⼀般由程序员分配释放，若程序员不释放，程序结束时可能由OS回收。注意，与数据结构中的堆是两回事，分配⽅式倒是类似于链表。
+全局区（静态区）（Static）：全局变量和静态变量被分配到同⼀块内存中。在C++中，全局区还包含了常量区，字符串常量和其他常量也是存储在此。
+常量区：是全局区的⼀部分，存放常量，不允许修改。
+代码区（Text）：存放函数体的⼆进制代码。
+介绍⼀下内存对齐内存对齐就是就是将数据存放在内存的某个位置，使得CPU可以更快地访问到这个数据，以空间换时间的⽅式来提⾼ cpu 访问数据的性能。
+在C++中，内存对齐主要涉及到两个概念：对齐边界和填充字节。
+
+对齐边界：⼀般情况下，编译器会⾃动地将数据存放在它的⾃然边界上。例如，int类型的数据，它的⼤⼩为4字节，编译器会将其存放在4的倍数的地址上。这就是所谓的对齐边界。
+填充字节：为了满⾜对齐边界的要求，编译器有时候需要在数据之间填充⼀些字节。这些字节没有实际的意义，只是为了满⾜内存对齐的要求。
+为什么要字节对齐？
+平台原因(移植原因)：不是所有的硬件平台都能访问任意地址上的任意数据的；某些硬件平台只能在某些地址处取某些特定类型的数据，否则抛出硬件异常。
+性能原因：数据结构(尤其是栈)应该尽可能地在⾃然边界上对齐。原因在于，为了访问未对齐的内存，处理器需要作两次内存访问；⽽对齐的内存访问仅需要⼀次访问。
+动态链接库怎么装载到内存的？
+通过⽤mmap把该库直接映射到各个进程的地址空间中，尽管每个进程都认为⾃⼰地址空间中加载了该库，但实际上该库在内存中只有⼀份，mmap就这样很神奇和动态链接库联动起来了。
+
+函数调⽤的时候压栈怎么样的函数调⽤时，会进⾏以下压栈操作：
+保存返回地址：在函数调⽤前，调⽤指令会将下⼀条指令的地址（即函数调⽤后需要继续执⾏的地址）压⼊栈中，以便函数执⾏完毕后能够正确返回到调⽤点。
+保存调⽤者的栈帧指针：在函数调⽤前，调⽤指令会将当前栈帧指针（即调⽤者的栈指针）压⼊栈中，以便函数执⾏完毕后能够恢复到调⽤者的执⾏状态。
+传递参数：函数调⽤时，会将参数值依次压⼊栈中，这些参数值在函数内部可以通过栈来访问。
+分配局部变量空间：函数调⽤时，会为局部变量分配空间，这些局部变量会被保存在栈中。栈指针会相应地移动以适应新的局部变量空间。
+C++中堆和栈的区别申请⽅式：
+栈：由系统⾃动分配。例如，声明在函数中⼀个局部变量 int b，系统⾃动在栈中为b开辟空间。
+堆：需要程序员⾃⼰申请，并指明⼤⼩，在C语⾔中通过malloc函数，如 p1 = (char *)malloc(10);，在C++中⽤new运算符，如p2 = new char[20]申请后系统的响应：
+栈：只要栈的剩余空间⼤于所申请空间，系统将为程序提供内存，否则将报异常提⽰栈溢出。
+堆：⾸先应该知道操作系统有⼀个记录空闲内存地址的链表，当系统收到程序的申请时，会遍历该链表，寻找第⼀个空间⼤于所申请空间的堆结点，然后将该结点从空闲结点链表中删除，并将该结点的空间分配给程序，另外，对于⼤多数系统，会在这块内存空间中的⾸地址处记录本次分配的⼤⼩，这样，代码中的delete语句才能正确的释放本内存空间。另外，由于找到的堆结点的⼤⼩不⼀定正好等于申请的⼤⼩，系统会⾃动的将多余的那部分重新放⼊空闲链表中。
+申请⼤⼩的限制：
+栈：栈是向低地址扩展的数据结构，是⼀块连续的内存的区域。这句话的意思是栈顶的地址和栈的最⼤容量是系统预先规定好的，操作系统中，栈的⼤⼩是⼏MB，如果申请的空间超过栈的剩余空间时，将提⽰overflow。因此，能从栈获得的空间较⼩。
+堆：堆是向⾼地址扩展的数据结构，是不连续的内存区域。这是由于系统是⽤链表来存储的空闲内存地址的，⾃然是不连续的，⽽链表的遍历⽅向是由低地址向⾼地址。堆的⼤⼩受限于计算机系统中有效的虚拟内存。由此可见，堆获得的空间⽐较灵活，也⽐较⼤。
+
+⽣命周期：
+栈：栈的内存管理是⾃动的，变量的内存会在其作⽤域结束时⾃动释放堆：堆的内存管理需要⼿动进⾏，需要使⽤new关键字分配内存，并使⽤delete或delete[]关键字释放内存，否则会导致内存泄漏。
+new是在内存上哪⼀块去分配的内存？
+new所申请的内存区域在C++中称为⾃由存储区。很多编译器的new/delete都是以malloc/free为基础来实现的，所以通常都是借由堆实现来实现⾃由存储，这时候就可以说new所申请的内存区域在堆上。
+如果new内存失败了会是怎么样？
+会抛出std::bad_alloc异常，如果加上std::nothrow关键字，A* p = new (std::nothrow) A;，new 就不会抛出异常⽽是会返回空指针。
+C++ malloc和new的区别是什么？
+new和malloc区别：
+分配内存的位置：malloc是从堆上动态分配内存，new是从⾃由存储区为对象动态分配内存。⾃由存储区的位置取决于operator new的实现。⾃由存储区不仅可以为堆，还可以是静态存储区，这都看operator new在哪⾥为对象分配内存。
+返回类型安全性：malloc内存分配成功后返回void*，然后再强制类型转换为需要的类型；new操作符分配内存成功后返回与对象类型相匹配的指针类型；因此new是符合类型安全的操作符。
+内存分配失败返回值：malloc内存分配失败后返回NULL。new分配内存失败则会抛异常（bac_alloc）。
+分配内存的⼤⼩的计算：使⽤new操作符申请内存分配时⽆须指定内存块的⼤⼩，编译器会根据类型信息⾃⾏计算，⽽malloc则需要显式地指出所需内存的尺⼨。
+是否可以被重载：opeartor new /operator delete可以被重载。⽽malloc/free则不能重载。
+
+new 和 malloc 如何判断是否申请到内存？
+malloc ：成功申请到内存，返回指向该内存的指针；分配失败，返回 NULL 指针。
+new ：内存分配成功，返回该对象类型的指针；分配失败，抛出 bac_alloc 异常。
+delete和free的区别new/delete是C++的操作符，⽽malloc/free是C中的函数。
+new做两件事，⼀是分配内存，⼆是调⽤类的构造函数；同样，delete会调⽤类的析构函数和释放内存。⽽malloc和free只是分配和释放内存。
+new建⽴的是⼀个对象，⽽malloc分配的是⼀块内存；new建⽴的对象可以⽤成员函数访问，不要直接访问它的地址空间；malloc分配的是⼀块内存区域，⽤指针访问，可以在⾥⾯移动指针；new出来的指针是带有类型信息的，⽽malloc返回的是void指针。
+new/delete是保留字，不需要头⽂件⽀持；malloc/free需要头⽂件库函数⽀持。
+delete 实现原理？delete 和 delete[] 的区别？
+delete 的实现原理：
+⾸先执⾏该对象所属类的析构函数；
+进⽽通过调⽤ operator delete 的标准库函数来释放所占的内存空间。
+delete 和 delete [] 的区别：
+delete ⽤来释放单个对象所占的空间，只会调⽤⼀次析构函数；
+delete [] ⽤来释放数组空间，会对数组中的每个成员都调⽤⼀次析构函数。
+malloc 的原理？malloc 的底层实现？
+malloc 的原理:
+当开辟的空间⼩于 128K 时，调⽤ brk() 函数，通过移动 _enddata 来实现；
+当开辟空间⼤于 128K 时，调⽤ mmap() 函数，通过在虚拟地址空间中开辟⼀块内存空间来实现。
+
+malloc 的底层实现：
+brk() 函数实现原理：向⾼地址的⽅向移动指向数据段的⾼地址的指针 _enddata。
+mmap 内存映射原理：
+1. 进程启动映射过程，并在虚拟地址空间中为映射创建虚拟映射区域；
+2. 调⽤内核空间的系统调⽤函数 mmap()，实现⽂件物理地址和进程虚拟地址的⼀⼀映射关系；
+3. 进程发起对这⽚映射空间的访问，引发缺页异常，实现⽂件内容到物理内存（主存）的拷贝。
+malloc 1KB和1MB 有什么区别？
+malloc() 源码⾥默认定义了⼀个阈值：
+如果⽤户分配的内存⼩于 128 KB，则通过 brk() 申请内存；
+如果⽤户分配的内存⼤于 128 KB，则通过 mmap() 申请内存；
+注意，不同的 glibc 版本定义的阈值也是不同的。
+介绍⼀下malloc的brk，mmap实际上，malloc() 并不是系统调⽤，⽽是 C 库⾥的函数，⽤于动态分配内存。
+malloc 申请内存的时候，会有两种⽅式向操作系统申请堆内存。
+⽅式⼀：通过 brk() 系统调⽤从堆分配内存⽅式⼆：通过 mmap() 系统调⽤在⽂件映射区域分配内存；
+⽅式⼀实现的⽅式很简单，就是通过 brk() 函数将「堆顶」指针向⾼地址移动，获得新的内存空间。如下图：
+
+⽅式⼆通过 mmap() 系统调⽤中「私有匿名映射」的⽅式，在⽂件映射区分配⼀块内存，也就是从⽂件映射区“偷”了⼀块内存。如下图：
+
+分页内存管理说⼀下分页是把整个虚拟和物理内存空间切成⼀段段固定尺⼨的⼤⼩。这样⼀个连续并且尺⼨固定的内存空间，我们叫页（Page）。在 Linux 下，每⼀页的⼤⼩为 4KB。
+虚拟地址与物理地址之间通过页表来映射，如下图：
+页表是存储在内存⾥的，内存管理单元 （MMU）就做将虚拟内存地址转换成物理地址的⼯作。
+⽽当进程访问的虚拟地址在页表中查不到时，系统会产⽣⼀个缺页异常，进⼊系统内核空间分配物理内存、更新进程页表，最后再返回⽤户空间，恢复进程的运⾏。
+在分页机制下，虚拟地址分为两部分，页号和页内偏移。页号作为页表的索引，页表包含物理页每页所在物理内存的基地址，这个基地址与页内偏移的组合就形成了物理内存地址，见下图。
+
+总结⼀下，对于⼀个内存地址转换，其实就是这样三个步骤：
+把虚拟内存地址，切分成页号和偏移量；
+根据页号，从页表⾥⾯，查询对应的物理页号；
+直接拿物理页号，加上前⾯的偏移量，就得到了物理内存地址。
+下⾯举个例⼦，虚拟内存中的页通过页表映射为了物理内存中的页，如下图：
+
+C++新特性说说你了解的C++11相关特性⾃动类型推断（auto）：引⼊了auto关键字，可以根据变量初始化表达式的类型⾃动推断变量的类型，使得代码更具灵活性和可读性。
+范围for循环：通过for (element : container)语法，允许直接遍历容器中的每个元素，简化了迭代操作，减少了代码量。
+移动语义和右值引⽤：通过引⼊右值引⽤（&&）和移动构造函数，减少了资源管理时的不必要拷贝操作，提⾼了性能。
+智能指针：std::shared_ptr和std::unique_ptr等智能指针类的引⼊，帮助管理动态分配的内存，避免内存泄漏和悬挂指针等问题。
+Lambda表达式：引⼊了匿名函数的Lambda表达式语法，能够更⽅便地定义和使⽤函数对象，减少了冗余代
+
+nullptr空指针：引⼊了nullptr关键字，⽤于表⽰空指针，替代了传统的NULL，避免了空指针常量与整数间
+的模糊问题。
+初始化列表：通过使⽤花括号{}来对对象初始化，统⼀了初始化语法，提供了更安全、简洁的初始化⽅式。
+默认和删除成员函数：引⼊了=default和=delete来指明默认构造函数、拷贝构造函数等的⽣成和禁⽌。
+强类型枚举：引⼊了枚举类（enum class），解决了传统枚举类型带来的全局命名空间和类型安全问题。
+多线程⽀持：引⼊了std::thread、std::mutex等多线程⽀持库，使得并发编程更加⽅便和安全。
+泛型编程优化：引⼊了constexpr关键字，允许在编译时计算表达式，提⾼了程序的性能。
+C++11 新特性了解哪些内容？
+类型推导与简化语法
+特性名称
+auto 关键
+⾃动推导变量类型，简化复杂类型声明（如迭代器）。
+auto x = 42; → int x
+decltype
+推导表达式类型，保留 const 和引⽤属性，适⽤于模板
+编程。
+int i=1; decltype(i) j = i; →
+int j
+右值引⽤与移动语义
+区分左值/右值，⽀持资源⾼效转移（如
+临时对象）。
+std::vector<int> v2 =
+std::move(v1);
+右值引⽤（&&）
+移动构造函数/赋值
+运算符
+减少深拷贝开销，通过资源转移提升性
+类中定义 ClassName(ClassName&&
+other) noexcept;
+完美转发
+（std::forward）
+保持参数原始类型，避免多次拷贝。
+模板中使⽤ std::forward<T>(arg)
+智能指针
+独占所有权，不可复制但可移动，替代
+auto_ptr。
+std::unique_ptr<int> ptr =
+std::make_unique<int>(10);
+std::unique_ptr
+std::shared_ptr
+共享所有权，引⽤计数管理资源，线程
+安全。
+std::shared_ptr<int> ptr =
+std::make_shared<int>(10);
+std::weak_ptr
+解决 shared_ptr 循环引⽤问题。
+std::weak_ptr<int> w_ptr = s_ptr;
+
+函数与模板增强
+Lambda 表达
+匿名函数，⽀持捕获外部变量，简化
+回调和算法。
+std::sort(vec.begin(), vec.end(), [](int a,
+int b) { return a < b; });
+变长参数模板
+⽀持任意数量/类型的模板参数，⽤
+于元编程和容器设计。
+template<typename... Args> void func(Args...
+args);
+constexpr 常
+量表达式
+编译时求值，优化性能，允许函数在
+编译期执⾏。
+constexpr int factorial(int n) { return n <=1
+? 1 : n*factorial(n-1); }
+并发编程⽀持
+原⽣多线程⽀持，结合互斥锁和原
+⼦操作实现同步。
+std::thread t(func); t.join();
+std::thread
+std::async 和
+std::future
+简化异步任务管理，获取异步操作
+结果。
+auto future = std::async(func); int
+result = future.get();
+auto 类型推导的原理是什么？
+auto 类型推导的原理：编译器根据初始值来推算变量的类型，要求⽤ auto 定义变量时必须有初始值。编译器推断
+出来的 auto 类型有时和初始值类型并不完全⼀样，编译器会适当改变结果类型使其更符合初始化规则。
+lambda表达式的原理是什么？
+从本质上讲，Lambda 表达式是编译器⾃动⽣成的⼀个匿名的函数对象（也称为仿函数）。当我们编写⼀个
+Lambda 表达式时，编译器会创建⼀个未命名的类，这个类重载了函数调⽤运算符 operator()。
+
+int main() {
+    auto lambda = [](int a, int b) { return a + b; };
+    int result = lambda(3, 4);
+    std::cout << "Result: " << result << std::endl;
+    return 0;
+}
+编译器会将上述 Lambda 表达式转换为类似下⾯的代码：
+// 编译器⽣成的未命名类
+class __lambda_4_13 {
+public:
+    __lambda_4_13() = default;
+    inline int operator()(int a, int b) const {
+        return a + b;
+    }
+};
+int main() {
+    __lambda_4_13 lambda;
+    int result = lambda(3, 4);
+    std::cout << "Result: " << result << std::endl;
+    return 0;
+}
+delete 函数和 default 函数的区别是什么？
+delete 函数：= delete 表⽰该函数不能被调⽤。
+default 函数：= default 表⽰编译器⽣成默认的函数，例如：⽣成默认的构造函数。
+#include <iostream>
+using namespace std;
+class A
+{
+public:
+  A() = default; // 表示使⽤默认的构造函数
+  ~A() = default; // 表示使⽤默认的析构函数
+  A(const A &) = delete; // 表示类的对象禁⽌拷⻉构造
+  A &operator=(const A &) = delete; // 表示类的对象禁⽌拷⻉赋值
+};
+int main()
+{
+
+A ex1;
+  A ex2 = ex1; // error: use of deleted function 'A::A(const A&)'
+  A ex3;
+  ex3 = ex1; // error: use of deleted function 'A& A::operator=(const A&)'
+  return 0;
+}
+C++ 11 nullptr ⽐ NULL 优势是什么？
+两者的区别：
+NULL：预处理变量，是⼀个宏，它的值是 0，定义在头⽂件 中，即 #define NULL 0。
+nullptr：C++ 11 中的关键字，是⼀种特殊类型的字⾯值，可以被转换成任意其他类型。
+nullptr 的优势：
+有类型，类型是 typdef decltype(nullptr) nullptr_t;，使⽤ nullptr 提⾼代码的健壮性。
+函数重载：因为 NULL 本质上是 0，在函数调⽤过程中，若出现函数重载并且传递的实参是 NULL，可能会
+出现，不知和哪⼀个函数匹配的情况；但是传递实参 nullptr 就不会出现这种情况。
+#include <iostream>
+#include <cstring>
+using namespace std;
+void fun(char const *p) {
+    cout << "fun(char const *p)" << endl;
+}
+void fun(int tmp) {
+    cout << "fun(int tmp)" << endl;
+}
+int main() {
+    fun(nullptr); // fun(char const *p)
+    /*
+    fun(NULL); // error: call of overloaded 'fun(NULL)' is ambiguous
+    */
+    return 0;
+}
+C++问题排查
+
+linux程序崩溃怎么定位问题？
+如果开启了core dump⽂件的转存，那么程序崩溃之后，就会⽣成 core dump ⽂件，这⾥⾯会有程序运⾏时的堆栈信息，然后我们可以⽤ gdp ⼯具去分析 core dump ⽂件。
+gdb myapp core在 GDB 中，使⽤ bt（backtrace）命令可以查看程序崩溃时的调⽤栈：
+(gdb) bt如果程序崩溃问题可以重现，页可以使⽤ GDB 直接调试程序。在编译程序时，使⽤ -g 选项添加调试信息。例如：
+gcc -g -o myapp myapp.c使⽤ GDB 启动程序并运⾏，当程序崩溃时，GDB 会停在崩溃的位置。
+gdb myapp(gdb) run程序崩溃后，使⽤ bt 命令查看调⽤栈，找出问题所在的函数和代码⾏。
+有些程序会在崩溃时输出错误信息到标准错误输出（stderr），那么这时候直接去看错误⽇志就⾏了。
+cat error.log内存泄露怎么避免？
+可以使⽤使⽤智能指针，C++提供了智能指针（如std::shared_ptr、std::unique_ptr等），可以⾃动管理动态分配的内存。智能指针利⽤了RAII（资源获取即初始化）的原则，在对象⽣命周期结束时⾃动释放内存，避免了显式调⽤delete的繁琐和遗。
+也可以使⽤内存泄漏检测⼯具（如Valgrind等）来分析程序，在程序运⾏过程中检测内存泄漏，并及时修复。
+
+如果遇到内存泄漏这种问题，你⼀般是怎么去解决？
+打断点定位然后做处理，后来思考对⽅应该是想让我回答这种处理措施
+在程序中加⼊必要的错误处理代码，避免程序因为异常情况⽽导致内存泄漏。
+使⽤智能指针等RAII机制，⾃动管理内存，避免⼿动管理内存的⿇烦和出错风险。
+使⽤内存分析⼯具，检测程序中的内存泄漏，并进⾏相应的修复。
+内存泄露怎么检测？
+可以⽤ Valgrind ⼯具。
+⾸先看⼀段 C 程序⽰例，⽐如：
+#include <stdlib.h>
+int main()
+{
+    int *array = malloc(sizeof(int));
+    return 0;
+}
+编译程序：gcc -g -o main main.c，⽐哪⼀需要加上 -g 选项打开调试，使⽤ IDE 的可以⽤ Debug 模式编译。
+使⽤ Valgrind 检测内存使⽤情况：
+valgrind --tool=memcheck --leak-check=full ./main
+结果：
+==31416== Memcheck, a memory error detector
+==31416== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==31416== Using Valgrind-3.13.0 and LibVEX; rerun with -h for copyright info
+==31416== Command: ./main_c
+==31416==
+==31416==
+==31416== HEAP SUMMARY:
+==31416==     in use at exit: 4 bytes in 1 blocks
+==31416==   total heap usage: 1 allocs, 0 frees, 4 bytes allocated
+==31416==
+==31416== 4 bytes in 1 blocks are definitely lost in loss record 1 of 1
+==31416==    at 0x4C2DBF6: malloc (vg_replace_malloc.c:299)
+==31416==    by 0x400537: main (main.c:5)
+==31416==
+==31416== LEAK SUMMARY:
+==31416==    definitely lost: 4 bytes in 1 blocks
+==31416==    indirectly lost: 0 bytes in 0 blocks
+==31416==      possibly lost: 0 bytes in 0 blocks
+
+==31416==    still reachable: 0 bytes in 0 blocks==31416==         suppressed: 0 bytes in 0 blocks==31416====31416== For counts of detected and suppressed errors, rerun with: -v==31416== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)
+先看看输出信息中的 HEAP SUMMARY，它表⽰程序在堆上分配内存的情况，其中的 1 allocs 表⽰程序分配了 1 次内存，0 frees 表⽰程序释放了 0 次内存，4 bytes allocated 表⽰分配了 4 个字节的内存。
+另外，Valgrind 也会报告程序是在哪个位置发⽣内存泄漏。例如，从下⾯的信息可以看到，程序发⽣了⼀次内存泄漏，位置是 main.c ⽂件的第 5 ⾏：
+==31416== 4 bytes in 1 blocks are definitely lost in loss record 1 of 1==31416==    at 0x4C2DBF6: malloc (vg_replace_malloc.c:299)
+==31416==    by 0x400537: main (main.c:5)
+C++代码异常core dump会⽣成⼀个栈，⾥⾯内容是什么？
+栈内容就是程序崩溃前的 “现场录像”，能帮你顺着调⽤链找到哪⾥出了问题，以及当时的变量状态。当时的变量状态。主要包含这些信息：
+函数调⽤链：从崩溃的那个函数开始，⼀层层往上列所有调⽤它的函数。⽐如 A 调⽤ B，B 调⽤ C，C 崩溃了，栈⾥就会显⽰ C → B → A 的顺序，能看出 “崩溃是从哪个⼊⼜⼀步步⾛到这⾥的”。
+每个函数的地址：记录每个函数在内存中的具体地址（⽐如0x400520），结合编译时的符号表（如果没被strip 掉），就能对应到具体是哪个函数（⽐如main()、func()）。
+函数的参数和局部变量：每个函数调⽤时传⼊的参数值、以及函数内部定义的临时变量（⽐如int a=5中的
+a），会按栈的顺序保存。这能帮你排查 “是不是参数传错了”“变量值是不是异常了”。
+栈指针位置：记录崩溃时栈顶的位置，告诉你当前栈⽤到了哪⾥，有没有溢出（⽐如栈被写满了）。
+最新的图解⽂章都在公众号⾸发，别忘记关注哦！！如果你想加⼊百⼈技术交流群，扫码下⽅⼆维码回复「加群」。
+
+求职辅导训练营⼩林后端开发训练营⼩林后端开发训练营：针对⾯试求职的 Java/Go 后端训练营，由多位⼤⼚导师，帮助校招/社招学员从 0 到 1 拿到满意的 offer
+
+⼩林社招后端1v1私教⼩林社招后端1v1私教：针对社招⾯试跳槽的 Java/Go 后端训练营，由 1 位⼤⼚导师全程跟进辅导，帮助学员后端系统全⾯的提升
+
+⼩林⼤模型开发训练营⼩林⼤模型开发训练营：针对⾯试求职的⼤模型AI应⽤开发训练营，已帮助数百位零基础同学在校招/社招中拿到了满意的 offer
+
+⼩林C++开发训练营⼩林C++开发训练营：针对⾯试求职的 C++ 开发特训，⼤⼚导师全程带练，帮助学员从语法基础项⽬实战，冲击⾼薪offer
+
+⼩林测试开发训练营⼩林测试开发训练营：针对⾯试求职的测试开发训练营，⼤⼚导师 1v1 私教，帮助校招/社招学员从 0 到 1 拿到测开满意的 offer
+
+⾯试必备AI Agent 项⽬《智能OnCall Agent项⽬》：针对 AI 应⽤开发打造的项⽬，涵盖 10 万字⽂档教程+简历写法+⾯试题，学完可直接拿去⾯试
+
+⼩林简历制作⽹站⼩林简历-简历模版制作：免费+⽆⽔印在线简历模版制作，覆盖超 20+ 个专业精美模版，让你的简历⽐别⼈先被看见
+
+最新的图解⽂章都在公众号⾸发，别忘记关注哦！！如果你想加⼊百⼈技术交流群，扫码下⽅⼆维码回复「加群」。
+番外篇｜⼩林图解故事
+
+我又坚持⼀年了 ｜2021年度总结写于：2022-01-03，原⽂地址：我又坚持⼀年！
+⼤家好，我是⼩林，迟来的新年快乐！
+前两天陪家⾥⼈玩去了，也给⾃⼰休息了两天，回顾去年，我⼤部分节假⽇都有在更新⽂章，有时候出去玩的时候，⼼⾥总惦记今天要发⽂章，所以每次都玩的不是很尽兴，总想快点回家写⽂章。
+⾃从出门到哪都得带上⼜罩后，我总感觉时间还在 2020 年，结果恍惚间竟然 2022 年了，虽然年份已到这，但是嘴⾥说年份或者⼿写年份的时候，总是想到 2020 年，有没有同感的⼩伙伴。
+⼀年过去了，这是我坚持写图解⽂章的第⼆个年头。
+虽然去年没有做出什么耀眼的事情，但是还是简单给⾃⼰做个年终总结，给⾃⼰⼀个交代，告别过去，迎接新的期去年，我主要输出的主线是「图解⽹络、图解系统、图解MySQL、图解Redis」类的系列⽂章。
+都是偏向后端技术栈，⽂章的内容也都是偏向⾯试中常问的知识，每⼀篇都⾃⼰⼿绘了很多图，⽬的也很简单，击破⼤家对于「⼋股⽂」的恐惧。
+⼤概在去年中的时候，我觉得图解⽹络和图解系统系列⽂章写的差不多了，有很多读者反馈希望将这些⽂章做个汇于是，我就将它们汇总了起来，出了图解⽹络和图解系统两本电⼦书，每⼀本电⼦书基本都是接近 20W 字 + 500 张⼩林的图解系统，⼤曝光！
+不鸽了，⼩林的「图解⽹络 3.0 」发布！
+出了后反响出奇的好，得到了⾮常的读者的认可，同时也有很多出版社⽼师找我出书。甚⾄，还被微信官⽅评定为「互联⽹精英」都在看的⽂章，有点好笑，但是侧⾯证明了，我的读者们都是精英哈哈！
+
+每隔⼀段时间，都有不少⼩伙伴跑来私信我说，看完我的图解，⾯试时再遇到计算机⽹络和操作系统⽅⾯的⾯试题都没在怕的了，不少⼩伙伴也因此斩获了多家⼤⼚ offer。
+
+我也把读者们的故事收录在了这⾥：⼩林读者们的校招经验。这⾥⾯基本都是读者们去去年⾯试的分享，包含学习经验分享、⾯试⼼得分享、转⾏⼼得分享、项⽬经验分享等等。今年要准备春招或者秋招的⼩伙伴可以去看看前辈们的经验，你会有所帮助的。
+年中图解⽹络 PDF 发布后，我也没有停⽌这个系列⽂章的更新，后⾯我根据 PDF 缺失的内容，以及读者⾯试时遇到的⽹络问题又输出了 20 篇⽂章，来年又可以出⼀个更完善的图解⽹络 PDF 了！
+⽐较可惜是，图解MySQL 和图解Redis 还在连载中，内容还没到能整理成 PDF  级别。虽说如此，但是这两个系列⽂章，每个系列都写了 10 多篇⽂章，每⼀篇依然硬核，且饱含⼤量的图⽚。
+除了图解系列的技术⽂章，我在去年写了⼀些其他精彩的⽂章，我这⾥汇总下：
+我的看书⼼得，帮助到了很多同学，建议没看过的同学，去看看：看书的⼀点⼩建议。
+⽤⼀个案例把计算机原理 + 操作系统 + 数据结构 + 计算机⽹络融会贯通，带⼤家感受下感受计算基础之美：
+如何将计算机组成、操作系统、计算机⽹络、数据结构与算法融会贯通？
+
+计算机基础学习路线，包含书籍和视频推荐：计算机基础学习路线回购我写博客以来拿到的礼品：又得奖了！
+我记笔记和画图⼯具的分享：最适合程序员的云笔记？ + 最适合程序员的画图⼯具？
+发布图解⽹络和图解系统的两篇⽂章的底部我都了赞赏，成了我赞赏最多的两篇⽂章。
+⾄今，累计收到了近 700 ⼈的赞赏，累计⾦额⼤概有 3400 元。
+除了微信公众号⽂章⾥的赞赏，我因为在 PDF 末尾都放了赞赏码，所以时不时也会收到来⾃远⽅读者的打赏的钱。
+
+每当打开微信，收到⼤家因为看了我的 PDF 收获很⼤，⽽因此⽤打赏的⾏动表⽰感谢，我都会感到⽆⽐的温暖，也很受⿎励，这种感觉很难⾔语，是⼀种很棒的感觉。
+这些累计的收到打赏的钱，我基本都捐给河南郑州。
+
+因为 21年7⽉底的时候，郑州发⽣了有史以来最⼤的洪⽔，当时极度缺乏物资，更何况关注我的读者⾥，有 1000 多位是来⾃郑州的，于是就抛砖引⽟捐了点⼩钱。
+所以，这是我去年做的最有意义的事情，⽤⾃⼰输出⽂章收获读者们的打赏认可，我又⽤这笔钱为真正需要的⼈带去了多⼀点的温暖。
+另外，去年我在公众号和朋友圈累计送出了 200 多本书，下⾯是我去年在朋友圈点赞送书活动：
+
+去年我养了两只猫，⼀个是美短，⼀个是银渐层。
+美短已经⼀岁多了，银渐层也已经 6 个⽉了。银渐层这只特别爱吃，吃完⾃⼰的猫粮，还要抢美短碗⾥的猫粮，所以现在的体型逐渐往肥美发展，重量已经超过⼀岁多的美短了。
+这两只猫咪性格都⽐较好，也很乖，没有发⽣过抓⼈事件，两只相处的也很和谐。
+去年最⾃豪的事情，⾃⼰出钱帮爸妈放置了 5 年的⽑坯房⼦装修了。
+房⼦装修了很久，因为全程都是我们⾃⼰设计和布置的，最近终于⼊住了进来，房⼦的装修风格是现代风格。
+
+爸妈在惠州开茶叶店，这房⼦是我爸妈奋⽃了⼤半辈⼦买的房⼦，做⽣意常年被⽋款，又追不回来，再加上线下⽣意越来越惨淡，以⾄于没有钱去装修这套房⼦，所以放置了 5 年之久，⼀直都是租着房⼦。
+然后⾃⼰前⼏年毕业出来⼯作后，攒了点钱，想着爸妈都 50 多岁了还租着房⼦，于是⼲脆就把爸妈的房⼦装修⼀波，这样住起来舒服点。
+
+装修完，⾃⼰所剩的钱也不多了，继续奋⽃，继续攒钱，争取早⽇买到⾃⼰的房⼦和车⼦。
+⼤家看到这，是不是觉得⼩林去年好像满满都⾃律感和正能量？
+其实并不是这样的，我也有⼀段时间过的很颓废，疯狂的摆烂。
+刚写公众号的时候，我每个星期真的跟打鸡⾎的⼀样，⽤下班时间不停地输⼊，然后不停地输出⾼质量的图解⽂章，真的是乐此不疲。
+但是这种鸡⾎状态，⼀旦没了，会觉得做的这些事情又累又⽆趣。
+去年 10 ⽉份的时候，⼯作上的事情越来越多，做的开发也越来越复杂，⼀天经历基本都耗在⼯作上，回到家就只想躺着，以放松为理由，刷 B 站、刷短视频，刷的越爽，⽂章就越不想写，但是每次刷完，焦虑感就越强。
+然后那时候又出了英雄联盟⼿游，我⼤学时很常玩英雄联盟，但是⼯作后就没在玩过。当时看到出了英雄联盟⼿游，我就想回味⼀下青春，开始玩起了⼿游。
+这游戏真的很容易上瘾，每次都嘴上说说⾃⼰每天只能玩 2 盘游戏，但是打排位上分的时候，⼀盘输了，就想下⼀盘扳回来，有了这个想法后，就会⼀直⼀直打，那时候我周末，时常打到凌晨 1-2 点。
+这种状态持续了 1-2 个⽉，当时排位是打到了钻⽯，也算是⼀个不错的战绩，但是现实中的事情却⼀塌糊涂，图解⽂章更新频率严重下降，⾃⼰很多计划做的事情，也没有执⾏到位。
+后⾯，有个夜晚被队友连坑输 5 盘游戏后，于是我就把游戏卸载了，感谢当晚让我顿悟的队友。
+卸载了游戏后，我就⼀顿猛输出。
+直接写了⼀篇今年最长的图解⽂章：为了拿捏 Redis 数据结构，我画了 40 张图（完整版），这篇⽂章⾼达 2 万字 +40张图。
+后⾯也陆陆续续输出了⼀些图解⽂章，但是还是没有完成《图解MySQL》和《图解Redis》PDF，这个遗憾就留着今年来补吧！
+最后，说下新年的⼀年，我对⾃⼰的期许。
+第⼀，不要通过熬夜透⽀⾝体的⽅式来半夜努⼒，我时常写图解⽂章，会写到半夜，但是我觉得这不是⼀个很好的状态，所以希望新的⼀年⾃⼰作息能保持正常，⾼效率地做事情。
+第⼆，每周抽时间多多运动。不求打造⼋块腹肌，但是期望⾃⼰有个健康的体魄，去年我基本没怎么运动，时间基本都拿来肝图解⽂章了。
+第三，尽早完成《图解MySQL》和《图解Redis》PDF。这个不停有读者在催，这个必须先拿下。
+第四，建⼀个计算机⼋股⽂⽹站，开源⾃⼰的⽂章。⾃⼰输出了那么久，⽽且都是按照系列知识来输出的，是有⼀定的系统性的，相⽐ PDF 这种离线阅读，在线阅读可能会更好，⽽且这样⼀些勘误也能及时更新。
+第五，能以视频化的⽅式输出⾃⼰的内容。这个时代，图⽂内容已经没有视频内容⾹了，再不变化，就要被淘汰第六，多学习⾮技术类的书籍或资料。虽说⾝为程序员我们⽤技术吃饭，但是我们应该扩宽⾃⼰的知识⾯，增加多⼀些可能性。
+
+以上就是我新的⼀年 flag。
+flag ⽴好好了，并不是要我们⼀定要完成，没完成也不丢脸的，它的意义在于给我们新的⼀年有⼀个前进的⼤⽅向这样，即使中途⾛歪了，也能回想起来⾃⼰的 flag，摆正回来，继续冲！
+我又坚持 3 年了 ｜2024年度总结写于：2025-01-28，原⽂地址：我坚持 3 年了！！
+⼤家好，我是⼩林。
+今天就是除⼣夜啦，时间过的真快，转眼又是⼀年，又是坚持输出的⼀年，这次上来跟回顾图解⽹站那些事。
+我的图解⽹站（xiaolincoding.com），在 2022 年正式上线，⾄今已经苟活快 3 年了，在这期间陪伴了⼏⼗万的读者，也很荣幸成为⼤家⾯试必刷的内容之⼀。
+最开始图解⽹站的内容是《图解⽹络》、《图解系统》、《图解MySQL》、《图解Redis》这四⼤系列，都是以图⽂的形式带⼤家攻破技术难点和重点知识。
+看我⽹站的⼤部分都是即将校招求职或者社招跳槽的同学们，之前有很多同学跟我分享了他与图解⽹站的故事，看到⼤家的故事，⼼中都有特别⼤的成就感！
+有备战⾯试的同学跟我说，他经常拿着 ipad 在实验室楼梯⾥，安静着看着我图解⽹站的内容，最⾼兴的是，这位同学告诉我他最后如愿上岸了⼤⼚。
+
+还有好硬核的读者，把我图解⽹络和图解系统打印出来学习，我只想知道这厚度，不知道会不会把泡⾯压坏哈哈哈，甚⾄感觉很适合垫电脑屏幕呢。
+也有同学跟我说，我的内容被他们⼤学⽼师推荐了。
+
+还有同学学校的就业分享会，看到我的图解⽹站被求职成功的学长学姐推荐啦
+
+还有同学⼊职⼤⼚之后，在⼤⼚内部技术论坛看到图解⽹站被他们的架构师推荐了。
+
+这些图解系列的⽂章内容过于硬核，会⽐较长，不太适合短期⾯试复习的内容，所以为了⽹站的内容更丰富，我就有了新⽬标，增加真实的⾯试题！
+于是，我在 2024 年，我又继续肝了⼀年，持续在公众号分享各⼤互联⽹公司的⾯经，这⼀肝就肝了近 100 万字。
+
+令我没想到的是，这⼀年竟然有 1560 ⼈看过我所有⾯经，你们都是我的精神股东！
+之所以⼀直持续在更新⾯经，主要也是让⼤家知道⾯试的时候，⾯试官到底对哪些知识是感兴趣的，不⾄于⼀头雾⽔的去⾯试，毫⽆准备的⾯试，通常⼤概率会失败的，不打没有准备的仗。
+但是也有不少在准备⾯试的时候，花了⾮常的多精⼒，可是也是像个⽆头苍蝇⼀样，啥都学⼀点，最终的结果也是不理想的，这种主要是⽅向没搞对。
+⼈⽣苦短，把有限精⼒放在⾯试官感兴趣的知识点来学习也是很关键的，这样的学习效果能事半功倍，把节省下来的时间，拿去好好玩，你们说是不是？
+做⼀件事容易，可要咬着⽛坚持做上⼀年，那可就太难了。
+
+到现在已经累计沉淀了近 200+ 篇「互联⽹中⼤⼚真实⾯经」，这⾥⾯涵盖了⼤家所熟悉的互联⽹公司的⾯经，所有的⾯经都来⾃于同学们真实⾯试题，并且我针对每⼀篇⾯经的技术⼋股都做了详细的解析。
+有天深夜晚上，我想着既然沉淀的内容越来越多的，很明显这已经是个很庞⼤的学习内容了，所幸我就把在公众号发布过上百篇⾯经好好整理⼀下，放到⽹站上供⼤家学习了。
+有了想法之后，就得⽴马说⼲就⼲！你们说是不是？
+所以，我在 2024 年给⽹站增加了两⼤块内容，分别是《Java⾯试题》、《⼤⼚真实⾯经》。
+https://xiaolincoding.com《Java⾯试题》系列是从写过的上百篇真实⾯经中，把⾯试题做了详细的分类，共总结了 10 套⾯试题，覆盖Java基础、Java 集合、Java 并发、Spring、MySQL、Redis、⽹络、操作系统、数据结构与算法，累计 20 万字，都是互联⽹⼤⼚后端开发⾯试常考的知识内容。
+
+https://xiaolincoding.com/interview/《⼤⼚真实⾯经》系列是根据公司类型来划分，精选出了 50+ 家公司的 Java ⾯经，并按照「互联⽹中⼤⼚」/「互联⽹中⼚」/「⼿机⼚」/「通信硬件⼚」/「新能源汽车⼚」/「银⾏」分类的⽅式，将这些精选的公司⾯经整理到⽹站。
+
+https://xiaolincoding.com/backend_interview/再来聊聊⽹站的打赏收⼊和运营成本。
+我⽹站是有挂⼀个赞赏码，时不时会收到⼀些读者们的打赏⽀持，其中令我影响深刻的是⼀位当妈妈读者跟我说，歇了⼀年，看了我⽹站的内容，学习到了很多知识，最终成功找到⼯作了。
+
+我也统计了⼀下，2024 年⽹站⼀共累计了收到了多少打赏，累计收到 180+位 读者的打赏，共有 1759.97 元。
+
+虽然说我⽹站很简单，但是耐不住同学们的学习热情，再加上⽹站的图⽚资源⾮常多，所以我⽹站的运营成本主要是流量成本，再加上⽹站时不时会被攻击或者盗刷流量，光是 2024 年这⼀年，⽹站就崩了 7 次，这要是在公司⾥，年终奖直接没了哈哈，这⽹站全年可⽤性 99 % 都没有。
+
+2024年5月网站小故事：
+网站被攻击，一晚上没了800元！
+2024年4月网站小故事：我的网站证书过期了。。。
+2023年9月网站小故事：手我网站又又又又崩了凹2023年5月网站小故事：
+网站又又又挂了2023年3月网站小故事：
+
+我也盘算了⼀下，⽹站这⼀年花了多少流量费：145（2 ⽉份）+500（4 ⽉份）+690（5 ⽉份）+100（6 ⽉份）+426（7 ⽉份）+266（8 ⽉份）+370（9 ⽉份）+426（10 ⽉份）+163（12 ⽉份）= 3086 元，再加上服务器⼀年的成本，超过 4000 元啦。
+虽然打赏的钱⽆法⽀撑⽹站的服务器运营费，但是这个没关系，公众号会有甲⽅爸爸⽀持哈哈。
+⼤家可以放⼀百个⼼，即使成本越来越⾼，⽹站我也会持续运营下去的。
+我⾃⼰回顾⽂章的时候，也是喜欢在⽹站去看过去写过的内容，更不想让⽹站消失在⼤家的记忆⾥。
+虽然说⽹站的内容不⾜以⽀撑⼤家长线的学习，但是当你们在需要的时候，打开⽹站来看看⾯试内容，能够陪伴⼤家某个关键的阶段，这就⾜够了。
+祝⼤家新春快乐，有蛇有得有福⽓，⽆忧⽆虑⽆烦恼，开⼼就好！！！

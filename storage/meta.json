@@ -1,0 +1,14 @@
+{
+  "embedding_model": "text-embedding-v4",
+  "chunk_count": 2678,
+  "dim": 1024,
+  "sources": [
+    "100道+CPP面试题（基础+面向对象+STL+内存管理+新特性）-小林coding-v2.0.pdf",
+    "100道+Golang面试题（基础+数据类型+并发+GMP+内存管理+垃圾回收）-小林coding-v2.0.pdf",
+    "300道+Java面试题（Java基础+集合+并发+JVM+Spring）-小林coding-v2.0.pdf",
+    "30道Linux命令+Git面试题-小林coding-v2.0.pdf",
+    "350道测试开发面试题-小林coding-v2.0.pdf",
+    "50道消息队列+分布式+系统设计-小林coding-v2.0.pdf",
+    "大厂后端面试真题-小林coding-白色.pdf"
+  ]
+}
