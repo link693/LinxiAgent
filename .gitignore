@@ -3,14 +3,12 @@
 .env
 .env.*
 
-# 知识库原文：含第三方版权资料，默认不入库；请自行放到 data/
+# 本地数据（不入库）
 data/
 data_backup/
-uploads/
-
-# 会话与个人 trace（含对话内容）
+storage/
 sessions/
-storage/traces.jsonl
+uploads/
 
 # python
 .venv/

@@ -2,17 +2,17 @@
 
 基于 **RAG + Function Calling** 的智能问答 Agent，支持本地知识库检索增强回答（PDF / Markdown / 文本），知识库未命中时可走联网搜索。
 
-**本仓库已附带八股 / 后端面试向知识库索引**（`storage/`，约 2600+ 切块）：克隆后配置 API Key 即可检索演示，无需先跑 Embedding。原文 PDF 因版权与体积未上传，扩充资料时请自行放入 `data/` 再提取、重建。
+演示语料来自八股 / 后端面试资料（见下）；**`data/` 与 `storage/` 均不入库**，需自行准备文档并建索引。
 
 ### 数据来源
 
-演示用索引由以下公开学习资料构建（[小林coding](https://xiaolincoding.com/) 系列面试题 PDF，仅作个人学习 / 项目演示）：
+作者本地演示曾使用 [小林coding](https://xiaolincoding.com/) 系列面试题 PDF（仅作个人学习 / 项目演示），例如：
 
 - 大厂后端面试真题
 - Java / C++ / Golang 面试题合集
 - Linux + Git、测试开发、消息队列 / 分布式 / 系统设计等分册
 
-仓库只提交向量索引与提取文本缓存（`storage/`），**不含** PDF 原件。资料版权归原作者所有；若用于公开传播或商业用途，请自行取得授权并替换为你有权使用的语料。
+资料版权归原作者所有。请自行取得合法来源后放入 `data/`，再提取、建索引；勿将无权分发的原件推到公开仓库。
 
 ---
 
@@ -93,19 +93,15 @@ cp .config.example .config          # Windows: copy .config.example .config
 # 编辑 .config：填入 API Key，并按需改 CHAT_MODEL / EMBEDDING_MODEL 等
 
 cd ..
-python -m LinxiAgent                # CLI（已有 storage/ 索引时可直接聊）
-# python -m LinxiAgent.app.web      # Web → http://127.0.0.1:7860
+
+# 自备 pdf/md/txt 到 LinxiAgent/data/ 后：
+python -m LinxiAgent.rag.pdf_extract --workers 4 --no-ocr   # 大 PDF 建议先跑
+python -m LinxiAgent.rag.rebuild                            # 建索引（耗 Embedding）
+python -m LinxiAgent                                        # CLI
+# python -m LinxiAgent.app.web                              # Web → http://127.0.0.1:7860
 ```
 
-仓库已含 `storage/` 索引时，**一般不必**再 `rebuild`。若要换模型或换自己的资料：
-
-```bash
-# 自备 pdf/md/txt 到 LinxiAgent/data/
-python -m LinxiAgent.rag.pdf_extract --workers 4 --no-ocr
-python -m LinxiAgent.rag.rebuild
-```
-
-**索引只建一次：** 成功后落在 `storage/`。之后启动会直接加载，不会全量 Embedding。换 Embedding 模型、改切块/资料并 `rebuild`、或删掉索引后才会再消耗向量额度。
+**索引只建一次：** 成功后落在本地 `storage/`（不进 Git）。之后启动会直接加载；换 Embedding、改资料并 `rebuild`、或删索引后才会再消耗向量额度。
 
 密钥只放 `.config`，勿提交仓库。
 
@@ -124,8 +120,8 @@ LinxiAgent/
 ├── eval/           # 检索评测
 ├── tests/
 ├── docs/           # README 演示截图
-├── data/           # 知识库原文（不入库；请自备）
-├── storage/        # 【已入库】八股知识库索引 / 提取缓存
+├── data/           # 知识库原文（不入库，自备）
+├── storage/        # 索引 / 提取缓存（不入库，rebuild 生成）
 ├── sessions/       # 会话历史（不入库，自动生成）
 ├── .config.example
 └── requirements.txt
@@ -133,13 +129,13 @@ LinxiAgent/
 
 ### `data/` · `storage/` · `sessions/`
 
+三者默认都在 `.gitignore`，**都不进仓库**。
+
 | 目录 | 是否进仓库 | 说明 |
 |------|------------|------|
-| `data/` | **否** | 放 pdf/md/txt。第三方八股 PDF 有版权且体积大（单文件常 >50MB），公开仓库不上传；请自行准备 |
-| `storage/` | **是** | 已包含构建好的八股/面试知识库索引（FAISS + chunks 等），clone 即可检索；`traces.jsonl` 仍忽略 |
-| `sessions/` | **否** | 首次对话自动创建；删除只影响聊天记录 |
-
-`storage/` 可删后按自己的 `data/` 重新 `pdf_extract` + `rebuild`。
+| `data/` | 否 | 自备 pdf/md/txt；不建则本地检索无内容 |
+| `storage/` | 否 | `pdf_extract` / `rebuild` 后自动生成；可删后重建 |
+| `sessions/` | 否 | 首次对话自动生成 |
 
 ---
 
