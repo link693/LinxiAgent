@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Linxi</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="rail">
+      <div class="brand">
+        <p class="brand-name">Linxi</p>
+        <p class="brand-sub">知识库问答</p>
+      </div>
+
+      <button type="button" class="btn-new" id="btnNew">新对话</button>
+
+      <div class="session-list" id="sessionList"></div>
+    </aside>
+
+    <main class="stage">
+      <header class="top">
+        <div>
+          <h1 id="title">新对话</h1>
+          <p class="hint" id="hint"></p>
+        </div>
+        <button type="button" class="btn-ghost" id="btnClear">清空</button>
+      </header>
+
+      <section class="thread" id="thread"></section>
+
+      <form class="composer" id="form">
+        <textarea id="input" rows="1" placeholder="输入消息，Enter 发送，Shift+Enter 换行"></textarea>
+        <button type="submit" id="btnSend">发送</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
