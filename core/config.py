@@ -16,7 +16,7 @@ def load_config() -> dict:
             f"请复制 LinxiAgent/.config.example 为 .config，并填入 Key。"
         )
 
-    with CONFIG_PATH.open(encoding="utf-8") as f:
+    with CONFIG_PATH.open(encoding="utf-8-sig") as f:
         cfg = json.load(f)
 
     key = str(cfg.get("DASHSCOPE_API_KEY", "")).strip()

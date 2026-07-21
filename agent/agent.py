@@ -7,7 +7,18 @@ import time
 from typing import Any
 
 from LinxiAgent.agent import history as hist
-from LinxiAgent.core.llm import CHAT_MODEL, MAX_HISTORY_ROUNDS, REWRITE_QUERY, client
+from LinxiAgent.agent.media import (
+    build_user_content,
+    content_to_display_text,
+    message_has_image,
+)
+from LinxiAgent.core.llm import (
+    CHAT_MODEL,
+    MAX_HISTORY_ROUNDS,
+    REWRITE_QUERY,
+    VISION_MODEL,
+    client,
+)
 from LinxiAgent.core.trace import Trace, new_trace
 from LinxiAgent.tools import Tools
 
@@ -150,9 +161,11 @@ class Agent:
 
         context = []
         for m in self.messages[-7:]:
-            if m.get("role") in {"user", "assistant"} and isinstance(m.get("content"), str):
-                if m["content"].strip():
-                    context.append({"role": m["role"], "content": m["content"][:500]})
+            if m.get("role") not in {"user", "assistant"}:
+                continue
+            text = content_to_display_text(m.get("content"))
+            if text:
+                context.append({"role": m["role"], "content": text[:500]})
         # 首轮（只有当前这一问）没有上下文，不需要改写
         if sum(1 for m in context if m["role"] == "user") < 2:
             return query
@@ -191,9 +204,11 @@ class Agent:
         return query
 
     def _chat_kwargs(self, *, stream: bool, tool_choice: str) -> dict:
+        api_msgs = self._api_messages()
+        model = VISION_MODEL if message_has_image(api_msgs) else CHAT_MODEL
         kwargs = {
-            "model": CHAT_MODEL,
-            "messages": self._api_messages(),
+            "model": model,
+            "messages": api_msgs,
             "tools": self.openai_tools,
             "tool_choice": tool_choice,
             "stream": stream,
@@ -261,19 +276,38 @@ class Agent:
         self._persist()
         return full_text
 
-    def chat(self, user_input: str, max_rounds: int = 3) -> str:
-        trace = new_trace(self.session_id, user_input)
+    def chat(
+        self,
+        user_input: str,
+        max_rounds: int = 3,
+        *,
+        images: list | None = None,
+    ) -> str:
+        preview = (user_input or "").strip() or ("[图片]" if images else "")
+        trace = new_trace(self.session_id, preview)
         answer = ""
         try:
-            answer = self._chat_impl(user_input, max_rounds, trace)
+            answer = self._chat_impl(user_input, max_rounds, trace, images=images)
         finally:
             if trace:
                 trace.finish(answer)
         return answer
 
-    def _chat_impl(self, user_input: str, max_rounds: int, trace: Trace | None) -> str:
-        self.messages.append({"role": "user", "content": user_input})
+    def _chat_impl(
+        self,
+        user_input: str,
+        max_rounds: int,
+        trace: Trace | None,
+        *,
+        images: list | None = None,
+    ) -> str:
+        content = build_user_content(user_input, images)
+        if isinstance(content, str) and not content.strip():
+            return "请输入问题，或附带图片（CLI: /img 路径 问题）。"
+        self.messages.append({"role": "user", "content": content})
         self._step = 0
+        if images:
+            print(f"[多模态] 使用视觉模型 {VISION_MODEL}（含 {len(images)} 张图）")
 
         for _ in range(max_rounds):
             try:

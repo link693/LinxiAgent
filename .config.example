@@ -3,6 +3,7 @@
   "SERPER_API_KEY": "你的serper key",
   "BASE_URL": "https://dashscope.aliyuncs.com/compatible-mode/v1",
   "CHAT_MODEL": "qwen3.7-plus",
+  "VISION_MODEL": "qwen3-vl-plus",
   "EMBEDDING_MODEL": "qwen3.7-text-embedding",
   "DATA_DIR": "data",
   "STORAGE_DIR": "storage",
