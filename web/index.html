@@ -11,7 +11,7 @@
     <aside class="rail">
       <div class="brand">
         <p class="brand-name">Linxi</p>
-        <p class="brand-sub">知识库问答</p>
+        <p class="brand-sub">知识库 · 多模态</p>
       </div>
 
       <button type="button" class="btn-new" id="btnNew">新对话</button>
@@ -31,8 +31,18 @@
       <section class="thread" id="thread"></section>
 
       <form class="composer" id="form">
-        <textarea id="input" rows="1" placeholder="输入消息，Enter 发送，Shift+Enter 换行"></textarea>
-        <button type="submit" id="btnSend">发送</button>
+        <div class="attach-row" id="attachRow" hidden>
+          <div class="attach-preview" id="attachPreview"></div>
+          <button type="button" class="btn-ghost" id="btnClearImg">移除图片</button>
+        </div>
+        <div class="composer-row">
+          <label class="btn-attach" title="上传图片">
+            <input type="file" id="fileImg" accept="image/*" hidden />
+            图片
+          </label>
+          <textarea id="input" rows="1" placeholder="输入消息，可附带图片；Enter 发送"></textarea>
+          <button type="submit" id="btnSend">发送</button>
+        </div>
       </form>
     </main>
   </div>

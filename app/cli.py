@@ -5,6 +5,7 @@ import sys
 
 from LinxiAgent.agent import Agent
 from LinxiAgent.agent import history as hist
+from LinxiAgent.agent.media import parse_cli_images
 from LinxiAgent.core.config import load_config
 from LinxiAgent.core.log import setup_logging
 from LinxiAgent.rag import build_index, rag_stats
@@ -22,6 +23,7 @@ def _print_help() -> None:
         "  delete <序号>        删除某个会话\n"
         "  clear                清空当前会话内容（会话还在）\n"
         "  rebuild              重建知识库索引\n"
+        "  /img <路径> [问题]   传图提问（也可用 @图片路径）\n"
     )
 
 
@@ -158,7 +160,19 @@ def main() -> None:
             print("[当前会话内容已清空]\n")
             continue
 
-        agent.chat(user)
+        try:
+            text, images = parse_cli_images(user)
+        except ValueError as e:
+            print(f"[失败] {e}\n")
+            continue
+        try:
+            agent.chat(text, images=images or None)
+        except FileNotFoundError as e:
+            print(f"[失败] {e}\n")
+            continue
+        except ValueError as e:
+            print(f"[失败] {e}\n")
+            continue
         print("\n")
 
 

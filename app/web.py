@@ -8,10 +8,11 @@ from pathlib import Path
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 
 from LinxiAgent.agent import Agent
 from LinxiAgent.agent import history as hist
+from LinxiAgent.agent.media import content_to_display_text
 from LinxiAgent.rag import build_index
 
 WEB_DIR = Path(__file__).resolve().parent.parent / "web"
@@ -22,8 +23,15 @@ app.mount("/static", StaticFiles(directory=WEB_DIR / "static"), name="static")
 
 
 class ChatIn(BaseModel):
-    message: str = Field(min_length=1)
+    message: str = ""
     session_id: str | None = None
+    images: list[str] = Field(default_factory=list)
+
+    @model_validator(mode="after")
+    def _need_text_or_image(self) -> ChatIn:
+        if not (self.message or "").strip() and not self.images:
+            raise ValueError("请输入文字或附带图片")
+        return self
 
 
 class NewSessionIn(BaseModel):
@@ -34,20 +42,38 @@ class RenameIn(BaseModel):
     title: str = Field(min_length=1)
 
 
+def _extract_images(content: object) -> list[str]:
+    if not isinstance(content, list):
+        return []
+    urls: list[str] = []
+    for part in content:
+        if not isinstance(part, dict) or part.get("type") != "image_url":
+            continue
+        url = (part.get("image_url") or {}).get("url")
+        if isinstance(url, str) and url.startswith("data:image/"):
+            urls.append(url)
+    return urls
+
+
 def _display_messages(session_id: str) -> list[dict]:
     raw = hist.load_messages(session_id) or []
     out = []
     for m in raw:
         role = m.get("role")
-        content = (m.get("content") or "").strip()
+        content = m.get("content")
+        text = content_to_display_text(content)
         # 跳过工具调用中间轮，避免把 Thought 草稿显示成回答
         if m.get("tool_calls"):
             continue
-        if role not in {"user", "assistant"} or not content:
+        if role not in {"user", "assistant"} or not text:
             continue
-        if content.lstrip().startswith(("Thought", "Action", "Observation")):
+        if text.lstrip().startswith(("Thought", "Action", "Observation")):
             continue
-        out.append({"role": role, "content": content})
+        item: dict = {"role": role, "content": text}
+        imgs = _extract_images(content)
+        if imgs:
+            item["images"] = imgs
+        out.append(item)
     return out
 
 
@@ -128,9 +154,15 @@ def api_chat(body: ChatIn):
 
     # 吞掉 Agent 控制台打印，前端只拿返回的最终回答
     buf = io.StringIO()
-    with redirect_stdout(buf):
-        agent = Agent(session_id=sid, persist=True, load_history=True)
-        answer = agent.chat(body.message.strip())
+    try:
+        with redirect_stdout(buf):
+            agent = Agent(session_id=sid, persist=True, load_history=True)
+            answer = agent.chat(
+                body.message.strip(),
+                images=body.images or None,
+            )
+    except (ValueError, FileNotFoundError) as e:
+        raise HTTPException(400, str(e)) from e
 
     return {
         "session_id": agent.session_id,

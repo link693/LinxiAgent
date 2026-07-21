@@ -217,13 +217,56 @@ button { font: inherit; }
 
 /* 输入区 */
 .composer {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
   padding: 12px 20px 16px;
   border-top: 1px solid var(--line);
   background: var(--panel);
 }
+
+.composer-row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 10px;
+  align-items: end;
+}
+
+.attach-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.attach-preview {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.attach-preview img,
+.bubble-imgs img {
+  max-height: 96px;
+  max-width: 160px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  object-fit: cover;
+}
+
+.btn-attach {
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--muted);
+  cursor: pointer;
+  user-select: none;
+}
+
+.btn-attach:hover { background: var(--hover); color: var(--ink); }
 
 .composer textarea {
   resize: none;
@@ -237,12 +280,12 @@ button { font: inherit; }
   outline: none;
   min-height: 44px;
   max-height: 140px;
+  width: 100%;
 }
 
 .composer textarea:focus { border-color: #a1a1aa; }
 
 #btnSend {
-  align-self: end;
   height: 44px;
   padding: 0 18px;
   border: none;
