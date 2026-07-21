@@ -1,6 +1,6 @@
 # LinxiAgent
 
-基于 **RAG + Function Calling** 的智能问答 Agent，支持本地知识库检索增强回答（PDF / Markdown / 文本），知识库未命中时可走联网搜索。
+基于 **RAG + Function Calling** 的智能问答 Agent：本地知识库检索增强回答（PDF / Markdown / 文本），支持 **多模态对话传图**，知识库未命中时可走联网搜索。
 
 演示语料来自八股 / 后端面试资料（见下）；**`data/` 与 `storage/` 均不入库**，需自行准备文档并建索引。
 
@@ -19,10 +19,11 @@
 ## 架构
 
 ```
-用户提问
+用户提问（文本 / 图片）
     │
     ▼
   Agent（多轮会话 / 历史截断）
+    │  含图 → VISION_MODEL，纯文本 → CHAT_MODEL
     │
     ├─ 可选：查询改写（消解指代）
     │
@@ -70,11 +71,12 @@ data/*.{pdf,md,txt}
 
 - **知识库问答（RAG）**：切块 → Embedding → FAISS；可选 BM25 + RRF + Rerank
 - **Function Calling**：`search_knowledge`（本地库）、`google_search`（联网，需配置搜索 Key）
+- **多模态对话**：CLI / Web 可传图；含图时自动切换 `VISION_MODEL`（与纯文本 `CHAT_MODEL` 可分开配置）
 - **PDF 混合提取**：有文字层直接抽；字符过少再 OCR；页眉页脚 / 水印 / 页码等统计过滤；提取与建索引分离并落盘缓存
 - **多会话**：历史落盘；发送时按轮数截断
 - **检索评测**：baseline（纯向量）vs 增强链路命中率脚本
 
-> 多模态图文对话 / 图文检索：规划中，当前未接入。
+> 图文检索（把图片当查询去搜库）尚未做；当前是「对话里看图」，不是多模态 RAG。
 
 ---
 
@@ -90,7 +92,7 @@ python -m venv .venv
 
 pip install -r requirements.txt
 cp .config.example .config          # Windows: copy .config.example .config
-# 编辑 .config：填入 API Key，并按需改 CHAT_MODEL / EMBEDDING_MODEL 等
+# 编辑 .config：填入 API Key，并按需改 CHAT_MODEL / VISION_MODEL / EMBEDDING_MODEL 等
 
 cd ..
 
@@ -111,7 +113,7 @@ python -m LinxiAgent                                        # CLI
 
 ```
 LinxiAgent/
-├── agent/          # Agent 主循环、会话历史
+├── agent/          # Agent 主循环、会话历史、多模态消息（media）
 ├── rag/            # PDF 提取、切块、Embedding、FAISS / BM25 / RRF / Rerank
 ├── tools/          # search_knowledge / google_search
 ├── core/           # 配置、LLM 客户端、日志、trace
@@ -168,9 +170,10 @@ CLI 常用命令：
 | `switch <序号>` | 切换到指定会话（如 `switch 1`） |
 | `clear` | 清空**当前**会话内容，会话本身还在 |
 | `rebuild` | 强制重建知识库索引（会再次 Embedding） |
+| `/img <路径> [问题]` | 传图提问（也可用正文里 `@图片路径`） |
 | `quit` | 退出 |
 
-另有：`rename <标题>`、`delete <序号>`、`help`。
+另有：`rename <标题>`、`delete <序号>`、`help`。Web 输入框旁点「图片」上传即可。
 
 ---
 
@@ -208,6 +211,9 @@ Get-Content LinxiAgent\storage\traces.jsonl -Tail 3 -Encoding utf8
 **5. Agent 与 RAG 边界清晰**  
 Agent 只负责工具循环与会话；检索、PDF、索引全在 `rag/`。换模型只改配置，不绑死某一家产品名。
 
+**6. 多模态对话与文本模型分离**  
+含图时切到 `VISION_MODEL`，纯文本仍用 `CHAT_MODEL`，避免全程走贵视觉模型；CLI `/img` 与 Web 上传统一成 OpenAI 兼容的 `image_url` 消息。
+
 ---
 
 ## 配置要点
@@ -219,7 +225,7 @@ Agent 只负责工具循环与会话；检索、PDF、索引全在 `rag/`。换�
 | `DASHSCOPE_API_KEY` | 模型服务 Key（必填） |
 | `SERPER_API_KEY` | 联网搜索（可选；不配则 `google_search` 不可用） |
 | `BASE_URL` | OpenAI 兼容接口地址 |
-| `CHAT_MODEL` / `EMBEDDING_MODEL` / `RERANK_MODEL` | 对话 / 向量 / 精排模型（自行配置） |
+| `CHAT_MODEL` / `VISION_MODEL` / `EMBEDDING_MODEL` / `RERANK_MODEL` | 对话 / 视觉 / 向量 / 精排（含图时用 `VISION_MODEL`） |
 | `RAG_TOP_K` / `RAG_SCORE_MIN` | 检索条数与分数阈值 |
 | `RAG_CHUNK_SIZE` / `RAG_CHUNK_OVERLAP` / `RAG_BATCH_SIZE` | 切块与 Embedding 批大小 |
 | `MAX_HISTORY_ROUNDS` | 发给模型的最近轮数（`<=0` 不截断） |
@@ -246,8 +252,7 @@ python -m pytest LinxiAgent/tests -q
 
 ## TODO
 
-- [ ] 多模态：对话传图识别 / 图文检索
-- [ ] CLI / Web 统一的图片输入体验
+- [ ] 图文检索（多模态 RAG：以图搜库）
 - [ ] 增量更新索引（避免全量 rebuild）
 - [ ] 更细的 trace 看板与评测集样例
 
